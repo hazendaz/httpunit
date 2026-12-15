@@ -16,6 +16,12 @@ import org.junit.jupiter.api.Test;
 public class ErrorTests {
 
     /**
+     * Instantiates a new error tests.
+     */
+    public ErrorTests() {
+    }
+
+    /**
      * Test addition.
      */
     @Test

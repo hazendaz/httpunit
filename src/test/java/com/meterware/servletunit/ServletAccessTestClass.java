@@ -20,6 +20,12 @@ import org.junit.jupiter.api.Test;
 public class ServletAccessTestClass extends ServletTestCase {
 
     /**
+     * Instantiates a new servlet access test class.
+     */
+    public ServletAccessTestClass() {
+    }
+
+    /**
      * Test servlet parameters.
      *
      * @throws Exception

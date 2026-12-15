@@ -27,6 +27,12 @@ class FrameScriptingTest extends HttpUnitTest {
     private WebConversation _wc;
 
     /**
+     * Instantiates a new frame scripting test.
+     */
+    FrameScriptingTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

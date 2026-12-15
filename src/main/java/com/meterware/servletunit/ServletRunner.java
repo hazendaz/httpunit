@@ -316,6 +316,12 @@ public class ServletRunner {
      */
     public static class JasperJSPServletDescriptor implements JSPServletDescriptor {
 
+        /**
+         * Instantiates a new jasper jsp servlet descriptor.
+         */
+        public JasperJSPServletDescriptor() {
+        }
+
         @Override
         public String getClassName() {
             return "org.apache.jasper.servlet.JspServlet";

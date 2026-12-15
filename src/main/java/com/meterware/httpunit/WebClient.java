@@ -1027,6 +1027,14 @@ public abstract class WebClient {
             }
         }
 
+        /**
+         * Contains key.
+         *
+         * @param key
+         *            the key
+         *
+         * @return true, if successful
+         */
         public boolean containsKey(Object key) {
             return super.containsKey(matchPreviousFieldName(key.toString()));
         }

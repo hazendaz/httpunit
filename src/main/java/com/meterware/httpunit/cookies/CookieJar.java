@@ -337,6 +337,12 @@ public class CookieJar {
     abstract class CookieRecipe {
 
         /**
+         * Instantiates a new cookie recipe.
+         */
+        CookieRecipe() {
+        }
+
+        /**
          * Extracts cookies from a cookie header. Works in conjunction with a cookie press class, which actually creates
          * the cookies and adds them to the jar as appropriate. 1. Parse the header into tokens, separated by ',' and
          * ';' (respecting single and double quotes) 2. Process tokens from the end: a. if the token contains an '=' we
@@ -677,6 +683,12 @@ public class CookieJar {
     class RFC2109CookieRecipe extends CookieRecipe {
 
         /**
+         * Instantiates a new rfc2109 cookie recipe.
+         */
+        RFC2109CookieRecipe() {
+        }
+
+        /**
          * check whether the given lower case String is a cookie attribute
          *
          * @param stringLowercase
@@ -702,6 +714,12 @@ public class CookieJar {
      * These cookies come from the <code>Set-Cookie2:</code> header
      **/
     class RFC2965CookieRecipe extends CookieRecipe {
+
+        /**
+         * Instantiates a new rfc2965 cookie recipe.
+         */
+        RFC2965CookieRecipe() {
+        }
 
         @Override
         protected boolean isCookieAttribute(String stringLowercase) {

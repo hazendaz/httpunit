@@ -199,4 +199,10 @@ class RequestTargetTest extends HttpUnitTest {
 
     /** The wc. */
     private WebConversation _wc;
+
+    /**
+     * Instantiates a new request target test.
+     */
+    RequestTargetTest() {
+    }
 }

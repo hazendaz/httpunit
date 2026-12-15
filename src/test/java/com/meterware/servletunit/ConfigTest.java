@@ -35,6 +35,12 @@ import org.junit.jupiter.api.Test;
 class ConfigTest {
 
     /**
+     * Instantiates a new config test.
+     */
+    ConfigTest() {
+    }
+
+    /**
      * Config object.
      *
      * @throws Exception
@@ -162,6 +168,12 @@ class ConfigTest {
 
         /** The response text. */
         static String RESPONSE_TEXT = "the desired content\r\n";
+
+        /**
+         * Instantiates a new config servlet.
+         */
+        ConfigServlet() {
+        }
 
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {

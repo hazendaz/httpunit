@@ -34,6 +34,12 @@ public class HTMLInputElementImpl extends HTMLControl implements HTMLInputElemen
     /** The behavior. */
     private TypeSpecificBehavior _behavior;
 
+    /**
+     * Instantiates a new html input element impl.
+     */
+    public HTMLInputElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLInputElementImpl();

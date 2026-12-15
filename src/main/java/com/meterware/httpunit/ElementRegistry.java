@@ -22,6 +22,12 @@ class ElementRegistry {
     private Map _map = new HashMap<>();
 
     /**
+     * Instantiates a new element registry.
+     */
+    ElementRegistry() {
+    }
+
+    /**
      * Registers an HttpUnit element for a node.
      *
      * @param node

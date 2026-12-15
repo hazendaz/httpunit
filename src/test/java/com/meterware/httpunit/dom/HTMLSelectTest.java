@@ -32,6 +32,12 @@ class HTMLSelectTest extends AbstractHTMLElementTest {
     private HTMLOptionElement[] _options;
 
     /**
+     * Instantiates a new html select test.
+     */
+    HTMLSelectTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

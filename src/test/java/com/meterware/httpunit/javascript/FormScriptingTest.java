@@ -48,6 +48,12 @@ import org.xml.sax.SAXException;
 public class FormScriptingTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new form scripting test.
+     */
+    public FormScriptingTest() {
+    }
+
+    /**
      * test to access form name in java script.
      *
      * @throws Exception
@@ -1702,6 +1708,12 @@ public class FormScriptingTest extends HttpUnitTest {
 
         /** The response prompt seen. */
         public List responsePromptSeen = new ArrayList<>();
+
+        /**
+         * Instantiates a new prompt collector.
+         */
+        PromptCollector() {
+        }
 
         @Override
         public boolean getConfirmation(String confirmationPrompt) {

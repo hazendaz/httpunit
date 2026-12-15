@@ -49,6 +49,12 @@ public class HTMLDocumentImpl extends DocumentImpl implements HTMLDocument, HTML
     private HTMLContainerDelegate _containerDelegate = new HTMLContainerDelegate(SKIP_IFRAMES);
 
     /**
+     * Instantiates a new html document impl.
+     */
+    public HTMLDocumentImpl() {
+    }
+
+    /**
      * Sets the i frames enabled.
      *
      * @param enabled

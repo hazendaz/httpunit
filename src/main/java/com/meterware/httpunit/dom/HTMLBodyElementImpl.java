@@ -22,6 +22,12 @@ public class HTMLBodyElementImpl extends HTMLElementImpl implements HTMLBodyElem
     /** The on load. */
     private HTMLEventHandler _onLoad = new HTMLEventHandler(this, "onload");
 
+    /**
+     * Instantiates a new html body element impl.
+     */
+    public HTMLBodyElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLBodyElementImpl();

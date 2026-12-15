@@ -32,6 +32,12 @@ import org.junit.jupiter.api.Test;
 class HTMLParserListenerTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new html parser listener test.
+     */
+    HTMLParserListenerTest() {
+    }
+
+    /**
      * Bad HTML page.
      *
      * @throws Exception

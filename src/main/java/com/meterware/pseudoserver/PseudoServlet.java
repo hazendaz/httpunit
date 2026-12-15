@@ -166,4 +166,10 @@ public abstract class PseudoServlet {
     /** The request. */
     private HttpRequest _request;
 
+    /**
+     * Instantiates a new pseudo servlet.
+     */
+    public PseudoServlet() {
+    }
+
 }

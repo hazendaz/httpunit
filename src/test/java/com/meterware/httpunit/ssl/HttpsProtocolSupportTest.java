@@ -25,6 +25,12 @@ import org.junit.jupiter.api.Test;
 class HttpsProtocolSupportTest {
 
     /**
+     * Instantiates a new https protocol support test.
+     */
+    HttpsProtocolSupportTest() {
+    }
+
+    /**
      * test the available HttpsProtocolProviders are available.
      *
      * @throws Exception

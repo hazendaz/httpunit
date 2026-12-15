@@ -32,6 +32,12 @@ public class ElementImpl extends NamespaceAwareNodeImpl implements Element {
     private ArrayList _listeners = new ArrayList<>();
 
     /**
+     * Instantiates a new element impl.
+     */
+    public ElementImpl() {
+    }
+
+    /**
      * Creates the element.
      *
      * @param owner

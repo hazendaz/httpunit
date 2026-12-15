@@ -34,6 +34,12 @@ class ScriptingSupport {
     private static java.util.Map _classSetterMaps = new java.util.HashMap<>();
 
     /**
+     * Instantiates a new scripting support.
+     */
+    ScriptingSupport() {
+    }
+
+    /**
      * Checks for named property.
      *
      * @param element

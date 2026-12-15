@@ -35,6 +35,12 @@ public class AttrImpl extends NodeImpl implements Attr {
     private Element _ownerElement;
 
     /**
+     * Instantiates a new attr impl.
+     */
+    public AttrImpl() {
+    }
+
+    /**
      * Creates the attribute.
      *
      * @param owner

@@ -29,6 +29,12 @@ class HTMLFormSubmitTest extends AbstractHTMLElementTest {
     private HTMLFormElement _form;
 
     /**
+     * Instantiates a new html form submit test.
+     */
+    HTMLFormSubmitTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

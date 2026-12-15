@@ -49,6 +49,12 @@ public class PostTest {
     static final String resourceName = "test";
 
     /**
+     * Instantiates a new post test.
+     */
+    public PostTest() {
+    }
+
+    /**
      * check the webresponse.
      *
      * @param response
@@ -140,6 +146,12 @@ public class PostTest {
 
         /** The location. */
         public static String location = null;
+
+        /**
+         * Instantiates a new test servlet.
+         */
+        TestServlet() {
+        }
 
         @Override
         protected void doGet(HttpServletRequest request, HttpServletResponse response)

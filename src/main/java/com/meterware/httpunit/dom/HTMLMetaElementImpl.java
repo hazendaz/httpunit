@@ -17,6 +17,12 @@ public class HTMLMetaElementImpl extends HTMLElementImpl implements HTMLMetaElem
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html meta element impl.
+     */
+    public HTMLMetaElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLMetaElementImpl();

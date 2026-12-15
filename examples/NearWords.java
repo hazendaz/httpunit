@@ -23,7 +23,13 @@ import org.xml.sax.SAXException;
  **/
 public class NearWords {
 
-	/***
+	/**
+     * Instantiates a new near words.
+     */
+    public NearWords() {
+    }
+
+    /***
 	 * start a search for the given word
 	 * 
 	 * @param params
@@ -106,6 +112,8 @@ class WordSeeker {
 
 	/**
 	 * 
+	 * Get options from response.
+	 *
 	 * @param pattern 
 	 * @return
 	 * @throws Exception

@@ -18,6 +18,12 @@ public class HTMLParagraphElementImpl extends HTMLElementImpl implements HTMLPar
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html paragraph element impl.
+     */
+    public HTMLParagraphElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLParagraphElementImpl();

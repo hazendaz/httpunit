@@ -266,6 +266,12 @@ public class Button extends FormControl {
      */
     class Scriptable extends FormControl.Scriptable {
 
+        /**
+         * Instantiates a new scriptable.
+         */
+        Scriptable() {
+        }
+
         @Override
         public void click() throws IOException, SAXException, URISyntaxException {
             doButtonAction();

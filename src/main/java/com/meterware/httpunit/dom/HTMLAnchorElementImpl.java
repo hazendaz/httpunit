@@ -20,6 +20,12 @@ public class HTMLAnchorElementImpl extends HTMLElementImpl implements HTMLAnchor
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html anchor element impl.
+     */
+    public HTMLAnchorElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLAnchorElementImpl();

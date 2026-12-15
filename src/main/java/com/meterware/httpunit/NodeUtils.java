@@ -24,6 +24,12 @@ import org.w3c.dom.NodeList;
 public class NodeUtils {
 
     /**
+     * Instantiates a new node utils.
+     */
+    public NodeUtils() {
+    }
+
+    /**
      * get the attribute with the given name from the given node as an int value.
      *
      * @param node

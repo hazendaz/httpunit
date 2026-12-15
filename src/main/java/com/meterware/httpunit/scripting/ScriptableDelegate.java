@@ -59,6 +59,12 @@ public abstract class ScriptableDelegate implements ScriptingHandler {
         }
     };
 
+    /**
+     * Instantiates a new scriptable delegate.
+     */
+    public ScriptableDelegate() {
+    }
+
     @Override
     public boolean supportsScriptLanguage(String language) {
         return getScriptEngine().supportsScriptLanguage(language);

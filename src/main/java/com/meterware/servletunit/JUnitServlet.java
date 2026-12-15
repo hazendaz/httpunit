@@ -192,6 +192,12 @@ public class JUnitServlet extends HttpServlet {
         private static final char CR = 13;
 
         /**
+         * Instantiates a new results formatter.
+         */
+        ResultsFormatter() {
+        }
+
+        /**
          * Gets the content type.
          *
          * @return the content type
@@ -305,6 +311,12 @@ public class JUnitServlet extends HttpServlet {
      * The Class DisplayedResultsFormatter.
      */
     abstract static class DisplayedResultsFormatter extends ResultsFormatter {
+
+        /**
+         * Instantiates a new displayed results formatter.
+         */
+        DisplayedResultsFormatter() {
+        }
 
         @Override
         protected void displayHeader(PrintWriter writer, String testClassName, TestExecutionSummary summary,
@@ -438,6 +450,12 @@ public class JUnitServlet extends HttpServlet {
      */
     static class TextResultsFormatter extends DisplayedResultsFormatter {
 
+        /**
+         * Instantiates a new text results formatter.
+         */
+        TextResultsFormatter() {
+        }
+
         @Override
         String getContentType() {
             return "text/plain";
@@ -480,6 +498,12 @@ public class JUnitServlet extends HttpServlet {
      * The Class HTMLResultsFormatter.
      */
     static class HTMLResultsFormatter extends DisplayedResultsFormatter {
+
+        /**
+         * Instantiates a new html results formatter.
+         */
+        HTMLResultsFormatter() {
+        }
 
         @Override
         String getContentType() {
@@ -579,6 +603,12 @@ public class JUnitServlet extends HttpServlet {
      * The Class XMLResultsFormatter.
      */
     static class XMLResultsFormatter extends ResultsFormatter {
+
+        /**
+         * Instantiates a new xml results formatter.
+         */
+        XMLResultsFormatter() {
+        }
 
         @Override
         String getContentType() {

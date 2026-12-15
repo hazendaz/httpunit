@@ -23,6 +23,12 @@ class NormalizeURLTest extends HttpUnitTest {
      */
 
     /**
+     * Instantiates a new normalize url test.
+     */
+    NormalizeURLTest() {
+    }
+
+    /**
      * Hostname no slash.
      *
      * @throws Exception

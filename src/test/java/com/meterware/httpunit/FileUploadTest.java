@@ -42,6 +42,12 @@ import org.junit.jupiter.api.Test;
 class FileUploadTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new file upload test.
+     */
+    FileUploadTest() {
+    }
+
+    /**
      * Parameters multipart encoding.
      *
      * @throws Exception
@@ -165,11 +171,11 @@ class FileUploadTest extends HttpUnitTest {
     /**
      * Tests for bug report 2822957.
      *
-     * @see <a href="https://sourceforge.net/tracker/?func=detail&amp;aid=2822957&amp;group_id=6550&amp;atid=106550">Bug
-     *      report 2822957</a>
-     *
      * @throws Exception
      *             if an error occurs
+     *
+     * @see <a href="https://sourceforge.net/tracker/?func=detail&amp;aid=2822957&amp;group_id=6550&amp;atid=106550">Bug
+     *      report 2822957</a>
      */
     @Test
     void removeFileParameter() throws Exception {
@@ -490,6 +496,12 @@ class ByteArrayDataSource implements DataSource {
  * The Class MimeEcho.
  */
 class MimeEcho extends PseudoServlet {
+    /**
+     * Instantiates a new mime echo.
+     */
+    MimeEcho() {
+    }
+
     @Override
     public WebResource getPostResponse() {
         StringBuilder sb = new StringBuilder();

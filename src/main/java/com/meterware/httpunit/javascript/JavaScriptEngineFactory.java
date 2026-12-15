@@ -19,6 +19,12 @@ import com.meterware.httpunit.scripting.ScriptingHandler;
  **/
 public class JavaScriptEngineFactory implements ScriptingEngineFactory {
 
+    /**
+     * Instantiates a new java script engine factory.
+     */
+    public JavaScriptEngineFactory() {
+    }
+
     @Override
     public boolean isEnabled() {
         try {

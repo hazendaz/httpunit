@@ -30,6 +30,12 @@ import org.junit.jupiter.api.Test;
 class CookieTest {
 
     /**
+     * Instantiates a new cookie test.
+     */
+    CookieTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception
@@ -393,11 +399,11 @@ class CookieTest {
     /**
      * Tests for bug report [2076028] "Cookies are handled incorrectly" and duplicate bug report [2871999].
      *
-     * @see <a href="https://sourceforge.net/tracker/?func=detail&amp;aid=2871999&amp;group_id=6550&amp;atid=106550">Bug
-     *      report 2871999</a>
-     *
      * @throws Exception
      *             if an error occurs
+     *
+     * @see <a href="https://sourceforge.net/tracker/?func=detail&amp;aid=2871999&amp;group_id=6550&amp;atid=106550">Bug
+     *      report 2871999</a>
      */
     @Test
     void httpOnlyCookiePath() throws Exception {
@@ -574,6 +580,12 @@ class CookieTest {
 
         /** The cookie num. */
         private int _cookieNum;
+
+        /**
+         * Instantiates a new mock listener.
+         */
+        private MockListener() {
+        }
 
         /**
          * Expect acceptance.

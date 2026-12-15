@@ -17,6 +17,12 @@ public class HTMLBaseElementImpl extends HTMLElementImpl implements HTMLBaseElem
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html base element impl.
+     */
+    public HTMLBaseElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLBaseElementImpl();

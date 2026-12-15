@@ -582,6 +582,12 @@ public class ParsedHTML {
     static class HtmlElementRecorder {
 
         /**
+         * Instantiates a new html element recorder.
+         */
+        HtmlElementRecorder() {
+        }
+
+        /**
          * Record html element.
          *
          * @param pot
@@ -640,6 +646,12 @@ public class ParsedHTML {
      * A factory for creating HTMLElement objects.
      */
     abstract static class HTMLElementFactory extends HtmlElementRecorder {
+
+        /**
+         * Instantiates a new html element factory.
+         */
+        HTMLElementFactory() {
+        }
 
         /**
          * To HTML element.
@@ -735,6 +747,12 @@ public class ParsedHTML {
      */
     static class DefaultElementFactory extends HTMLElementFactory {
 
+        /**
+         * Instantiates a new default element factory.
+         */
+        DefaultElementFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             // [ 1531005 ] getElementsWithAttribute **FIX**
@@ -775,6 +793,12 @@ public class ParsedHTML {
      * A factory for creating WebForm objects.
      */
     static class WebFormFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new web form factory.
+         */
+        WebFormFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return parsedHTML.toWebForm(element);
@@ -785,6 +809,12 @@ public class ParsedHTML {
      * A factory for creating WebLink objects.
      */
     static class WebLinkFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new web link factory.
+         */
+        WebLinkFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return parsedHTML.toLinkAnchor(element);
@@ -795,6 +825,12 @@ public class ParsedHTML {
      * A factory for creating TextBlock objects.
      */
     static class TextBlockFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new text block factory.
+         */
+        TextBlockFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return parsedHTML.toTextBlock(element);
@@ -824,6 +860,12 @@ public class ParsedHTML {
      */
     static class ScriptFactory extends HTMLElementFactory {
 
+        /**
+         * Instantiates a new script factory.
+         */
+        ScriptFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return null;
@@ -840,6 +882,12 @@ public class ParsedHTML {
      */
     static class NoScriptFactory extends HTMLElementFactory {
 
+        /**
+         * Instantiates a new no script factory.
+         */
+        NoScriptFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return parsedHTML.toNoscriptElement(element);
@@ -855,6 +903,12 @@ public class ParsedHTML {
      * A factory for creating WebFrame objects.
      */
     static class WebFrameFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new web frame factory.
+         */
+        WebFrameFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return parsedHTML.toWebFrame(element);
@@ -865,6 +919,12 @@ public class ParsedHTML {
      * A factory for creating WebIFrame objects.
      */
     static class WebIFrameFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new web i frame factory.
+         */
+        WebIFrameFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return parsedHTML.toWebIFrame(element);
@@ -885,6 +945,12 @@ public class ParsedHTML {
      * A factory for creating WebImage objects.
      */
     static class WebImageFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new web image factory.
+         */
+        WebImageFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return parsedHTML.toWebImage(element);
@@ -895,6 +961,12 @@ public class ParsedHTML {
      * A factory for creating WebTable objects.
      */
     static class WebTableFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new web table factory.
+         */
+        WebTableFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return parsedHTML.toWebTable(element);
@@ -923,6 +995,12 @@ public class ParsedHTML {
      * A factory for creating TableRow objects.
      */
     static class TableRowFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new table row factory.
+         */
+        TableRowFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             WebTable wt = getWebTable(pot);
@@ -959,6 +1037,12 @@ public class ParsedHTML {
      * A factory for creating TableCell objects.
      */
     static class TableCellFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new table cell factory.
+         */
+        TableCellFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             TableRow tr = getTableRow(pot);
@@ -995,6 +1079,12 @@ public class ParsedHTML {
      * A factory for creating FormControl objects.
      */
     static class FormControlFactory extends HTMLElementFactory {
+
+        /**
+         * Instantiates a new form control factory.
+         */
+        FormControlFactory() {
+        }
 
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
@@ -1040,6 +1130,12 @@ public class ParsedHTML {
      * A factory for creating WebList objects.
      */
     static class WebListFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new web list factory.
+         */
+        WebListFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             return parsedHTML.toOrderedList(element);
@@ -1075,6 +1171,12 @@ public class ParsedHTML {
      * A factory for creating ListItem objects.
      */
     static class ListItemFactory extends HTMLElementFactory {
+        /**
+         * Instantiates a new list item factory.
+         */
+        ListItemFactory() {
+        }
+
         @Override
         HTMLElement toHTMLElement(NodeUtils.PreOrderTraversal pot, ParsedHTML parsedHTML, Element element) {
             WebList webList = getWebList(pot);

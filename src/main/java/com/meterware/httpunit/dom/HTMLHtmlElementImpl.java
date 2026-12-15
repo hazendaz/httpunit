@@ -17,6 +17,12 @@ public class HTMLHtmlElementImpl extends HTMLElementImpl implements HTMLHtmlElem
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html html element impl.
+     */
+    public HTMLHtmlElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLHtmlElementImpl();

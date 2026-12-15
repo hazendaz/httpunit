@@ -19,6 +19,12 @@ public class CDATASectionImpl extends TextImpl implements CDATASection {
     private static final long serialVersionUID = 1L;
 
     /**
+     * Instantiates a new cdata section impl.
+     */
+    public CDATASectionImpl() {
+    }
+
+    /**
      * Creates the CDATA section.
      *
      * @param ownerDocument

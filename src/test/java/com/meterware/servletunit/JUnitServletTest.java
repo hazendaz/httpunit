@@ -46,6 +46,12 @@ class JUnitServletTest {
     private ServletRunner _runner;
 
     /**
+     * Instantiates a new j unit servlet test.
+     */
+    JUnitServletTest() {
+    }
+
+    /**
      * No test class specified.
      *
      * @throws Exception
@@ -302,6 +308,12 @@ class JUnitServletTest {
         /** The response text. */
         static String RESPONSE_TEXT = "the desired content";
 
+        /**
+         * Instantiates a new simple get servlet.
+         */
+        SimpleGetServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             resp.setContentType("text/html");
@@ -334,6 +346,12 @@ class JUnitServletTest {
 
         /** The runner. */
         private static ServletRunner _runner;
+
+        /**
+         * Instantiates a new my factory.
+         */
+        protected MyFactory() {
+        }
 
         @Override
         public InvocationContext newInvocation(ServletUnitClient client, FrameSelector targetFrame, WebRequest request,

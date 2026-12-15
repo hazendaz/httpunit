@@ -63,6 +63,12 @@ public abstract class HttpUnitTest extends HttpUserAgentTest {
     public static String warnDelim = "";
 
     /**
+     * Instantiates a new http unit test.
+     */
+    public HttpUnitTest() {
+    }
+
+    /**
      * show a warning for disabled Tests.
      *
      * @param testName

@@ -29,6 +29,12 @@ import org.junit.jupiter.api.Test;
 class NavigationTest {
 
     /**
+     * Instantiates a new navigation test.
+     */
+    NavigationTest() {
+    }
+
+    /**
      * Redirect.
      *
      * @throws Exception
@@ -139,6 +145,12 @@ class NavigationTest {
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
 
+        /**
+         * Instantiates a new origin servlet.
+         */
+        OriginServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             resp.setContentType("text/plain");
@@ -155,6 +167,12 @@ class NavigationTest {
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
 
+        /**
+         * Instantiates a new fowarder servlet.
+         */
+        FowarderServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             getServletContext().getRequestDispatcher("/target").forward(req, resp);
@@ -170,6 +188,12 @@ class NavigationTest {
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
 
+        /**
+         * Instantiates a new fowarder servlet2.
+         */
+        FowarderServlet2() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             req.getRequestDispatcher("/target").forward(req, resp);
@@ -184,6 +208,12 @@ class NavigationTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new fowarder servlet3.
+         */
+        FowarderServlet3() {
+        }
 
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
@@ -203,6 +233,12 @@ class NavigationTest {
         /** The Constant PREFIX. */
         static final String PREFIX = "expecting: ";
 
+        /**
+         * Instantiates a new includer servlet.
+         */
+        IncluderServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             resp.getWriter().print(PREFIX);
@@ -217,6 +253,12 @@ class NavigationTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new target servlet.
+         */
+        TargetServlet() {
+        }
 
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {

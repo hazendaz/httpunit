@@ -38,6 +38,12 @@ class PseudoServerTest {
     private static final PseudoServerTestSupport support = new PseudoServerTestSupport();
 
     /**
+     * Instantiates a new pseudo server test.
+     */
+    PseudoServerTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception
@@ -468,6 +474,12 @@ class PseudoServerTest {
 
         /** The Constant GET_DATA. */
         private static final String GET_DATA = "This is from the TestMethodServlet - GET";
+
+        /**
+         * Instantiates a new test method servlet.
+         */
+        private TestMethodServlet() {
+        }
 
         @Override
         public WebResource getResponse(String method) throws IOException {

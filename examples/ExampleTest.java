@@ -48,9 +48,9 @@ public class ExampleTest extends TestCase {
 	 * @param conversation - the conversation to use
 	 * @param request
 	 * @return the response
+	 * @throws Exception the exception
 	 * @throws an Exception if getting the response fails
 	 
-	 * @throws Exception the exception
 	 */
 	public WebResponse tryGetResponse(WebConversation conversation,WebRequest request) throws Exception {
 		WebResponse response=null;

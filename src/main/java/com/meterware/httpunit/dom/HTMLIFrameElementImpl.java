@@ -18,6 +18,12 @@ public class HTMLIFrameElementImpl extends HTMLElementImpl implements HTMLIFrame
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new htmli frame element impl.
+     */
+    public HTMLIFrameElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLIFrameElementImpl();

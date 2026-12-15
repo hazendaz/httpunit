@@ -20,6 +20,12 @@ public class TextImpl extends CharacterDataImpl implements Text {
     private static final long serialVersionUID = 1L;
 
     /**
+     * Instantiates a new text impl.
+     */
+    public TextImpl() {
+    }
+
+    /**
      * Creates the text.
      *
      * @param ownerDocument

@@ -126,6 +126,12 @@ public class Faq extends FragmentTemplate {
      */
     class IndexFormat implements FaqSectionFormat {
         /**
+         * Instantiates a new index format.
+         */
+        IndexFormat() {
+        }
+
+        /**
          * Append section start.
          *
          * @param sb the sb
@@ -177,6 +183,13 @@ public class Faq extends FragmentTemplate {
      * The Class BodyFormat.
      */
     class BodyFormat implements FaqSectionFormat {
+        /**
+         * Instantiates a new body format.
+         */
+        BodyFormat() {
+        }
+
+
         /**
          * Append section start.
          *
@@ -235,6 +248,12 @@ public class Faq extends FragmentTemplate {
         private String _title;
         /** The entries. */
         private ArrayList _entries = new ArrayList<>();
+
+        /**
+         * Instantiates a new section.
+         */
+        public Section() {
+        }
 
         /**
          * Sets the title.
@@ -304,6 +323,13 @@ public class Faq extends FragmentTemplate {
         private String _question;
         /** The answer. */
         private String _answer;
+
+
+        /**
+         * Instantiates a new faq entry.
+         */
+        public FaqEntry() {
+        }
 
 
         /**

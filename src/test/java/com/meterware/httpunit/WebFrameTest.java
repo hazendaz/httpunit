@@ -773,4 +773,10 @@ class WebFrameTest extends HttpUnitTest {
 
     /** The wc. */
     private WebConversation _wc;
+
+    /**
+     * Instantiates a new web frame test.
+     */
+    WebFrameTest() {
+    }
 }

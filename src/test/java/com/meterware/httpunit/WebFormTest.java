@@ -721,4 +721,10 @@ class WebFormTest extends HttpUnitTest {
 
     /** The wc. */
     private WebConversation _wc;
+
+    /**
+     * Instantiates a new web form test.
+     */
+    WebFormTest() {
+    }
 }

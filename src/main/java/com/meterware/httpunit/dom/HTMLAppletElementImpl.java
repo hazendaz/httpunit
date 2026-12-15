@@ -17,6 +17,12 @@ public class HTMLAppletElementImpl extends HTMLElementImpl implements HTMLApplet
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html applet element impl.
+     */
+    public HTMLAppletElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLAppletElementImpl();

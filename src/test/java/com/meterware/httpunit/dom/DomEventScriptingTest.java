@@ -28,6 +28,12 @@ class DomEventScriptingTest extends AbstractHTMLElementTest {
     private static final Object[] NO_ARGS = {};
 
     /**
+     * Instantiates a new dom event scripting test.
+     */
+    DomEventScriptingTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

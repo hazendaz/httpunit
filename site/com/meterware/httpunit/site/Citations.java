@@ -77,6 +77,13 @@ public class Citations extends FragmentTemplate {
 
 
         /**
+         * Instantiates a new section.
+         */
+        public Section() {
+        }
+
+
+        /**
          * Sets the title.
          *
          * @param title the title
@@ -127,6 +134,12 @@ public class Citations extends FragmentTemplate {
         private String _name;
         /** The text. */
         private String _text;
+
+        /**
+         * Instantiates a new citation.
+         */
+        public Citation() {
+        }
 
         /**
          * Sets the url.

@@ -31,6 +31,12 @@ import org.junit.jupiter.api.Test;
 class HttpServletResponseTest extends ServletUnitTest {
 
     /**
+     * Instantiates a new http servlet response test.
+     */
+    HttpServletResponseTest() {
+    }
+
+    /**
      * Default response.
      *
      * @throws Exception

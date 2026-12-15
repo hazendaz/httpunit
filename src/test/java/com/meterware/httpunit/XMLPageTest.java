@@ -31,6 +31,12 @@ import org.xml.sax.SAXException;
 class XMLPageTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new xml page test.
+     */
+    XMLPageTest() {
+    }
+
+    /**
      * Xml.
      *
      * @throws Exception

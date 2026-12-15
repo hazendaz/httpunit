@@ -35,6 +35,12 @@ public class FormParameter {
     private String _name;
 
     /**
+     * Instantiates a new form parameter.
+     */
+    public FormParameter() {
+    }
+
+    /**
      * Gets the unknown parameter.
      *
      * @return the uNKNOWN_PARAMETER

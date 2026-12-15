@@ -1166,4 +1166,10 @@ class HttpServletRequestTest extends ServletUnitTest {
             return null;
         }
     };
+
+    /**
+     * Instantiates a new http servlet request test.
+     */
+    HttpServletRequestTest() {
+    }
 }

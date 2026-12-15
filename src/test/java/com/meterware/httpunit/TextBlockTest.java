@@ -23,6 +23,12 @@ import org.junit.jupiter.api.Test;
 class TextBlockTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new text block test.
+     */
+    TextBlockTest() {
+    }
+
+    /**
      * Paragraph detection.
      *
      * @throws Exception

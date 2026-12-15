@@ -17,6 +17,12 @@ public class HTMLStyleElementImpl extends HTMLElementImpl implements HTMLStyleEl
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html style element impl.
+     */
+    public HTMLStyleElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLStyleElementImpl();

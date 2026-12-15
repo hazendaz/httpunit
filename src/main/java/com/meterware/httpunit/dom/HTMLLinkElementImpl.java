@@ -17,6 +17,12 @@ public class HTMLLinkElementImpl extends HTMLElementImpl implements HTMLLinkElem
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html link element impl.
+     */
+    public HTMLLinkElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLLinkElementImpl();

@@ -70,6 +70,12 @@ class JTidyHTMLParser implements HTMLParser {
     private static final char NBSP = (char) 160; // non-breaking space, defined by JTidy
 
     /**
+     * Instantiates a new j tidy html parser.
+     */
+    JTidyHTMLParser() {
+    }
+
+    /**
      * get the parser of the given url.
      *
      * @param url

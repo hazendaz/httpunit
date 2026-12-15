@@ -75,4 +75,10 @@ class NekoHTMLParser implements HTMLParser {
 
     /** The Constant NBSP. */
     private static final char NBSP = (char) 160; // non-breaking space, defined by nekoHTML
+
+    /**
+     * Instantiates a new neko html parser.
+     */
+    NekoHTMLParser() {
+    }
 }

@@ -16,6 +16,12 @@ public abstract class ServletTestCase {
     private static InvocationContextFactory _invocationContextFactory;
 
     /**
+     * Instantiates a new servlet test case.
+     */
+    public ServletTestCase() {
+    }
+
+    /**
      * Returns a client object which can access the servlet context in which this test is running.
      *
      * @return the servlet unit client

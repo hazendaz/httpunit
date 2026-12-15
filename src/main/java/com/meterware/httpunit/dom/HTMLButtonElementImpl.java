@@ -17,6 +17,12 @@ public class HTMLButtonElementImpl extends HTMLControl implements HTMLButtonElem
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html button element impl.
+     */
+    public HTMLButtonElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLButtonElementImpl();

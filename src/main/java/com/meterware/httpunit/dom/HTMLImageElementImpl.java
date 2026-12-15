@@ -17,6 +17,12 @@ public class HTMLImageElementImpl extends HTMLElementImpl implements HTMLImageEl
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html image element impl.
+     */
+    public HTMLImageElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLImageElementImpl();

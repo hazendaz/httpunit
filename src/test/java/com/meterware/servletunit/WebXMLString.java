@@ -81,6 +81,12 @@ class WebXMLString {
     public static String dtd = "javax/servlet/resources/web-app_2_3.dtd";
 
     /**
+     * Instantiates a new web xml string.
+     */
+    WebXMLString() {
+    }
+
+    /**
      * check that the dtd is on the CLASSPATH.
      *
      * @return true, if is dtd on classpath

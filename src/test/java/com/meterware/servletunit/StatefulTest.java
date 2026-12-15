@@ -37,6 +37,12 @@ import org.junit.jupiter.api.Test;
 class StatefulTest {
 
     /**
+     * Instantiates a new stateful test.
+     */
+    StatefulTest() {
+    }
+
+    /**
      * No initial state.
      *
      * @throws Exception
@@ -256,6 +262,12 @@ class StatefulTest {
 
         /** The response text. */
         static String RESPONSE_TEXT = "the desired content\r\n";
+
+        /**
+         * Instantiates a new stateful servlet.
+         */
+        StatefulServlet() {
+        }
 
         @Override
         protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {

@@ -39,6 +39,12 @@ public abstract class AbstractHTMLElementTest implements DomListener {
     private List _eventsReceived = new ArrayList<>();
 
     /**
+     * Instantiates a new abstract html element test.
+     */
+    public AbstractHTMLElementTest() {
+    }
+
+    /**
      * Sets the up abstract HTML element test.
      *
      * @throws Exception

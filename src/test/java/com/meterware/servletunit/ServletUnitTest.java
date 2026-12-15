@@ -20,6 +20,12 @@ public abstract class ServletUnitTest {
     // ------------------------------------ protected members ------------------------------------------
 
     /**
+     * Instantiates a new servlet unit test.
+     */
+    public ServletUnitTest() {
+    }
+
+    /**
      * Assert matching set.
      *
      * @param comment

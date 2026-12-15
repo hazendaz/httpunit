@@ -26,6 +26,12 @@ import org.junit.jupiter.api.Test;
 class NekoEnhancedScriptingTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new neko enhanced scripting test.
+     */
+    NekoEnhancedScriptingTest() {
+    }
+
+    /**
      * Embedded document write.
      *
      * @throws Exception

@@ -591,6 +591,12 @@ class ServletUnitHttpResponse implements HttpServletResponse {
     private List<Cookie> _cookies = new ArrayList<>();
 
     /**
+     * Instantiates a new servlet unit http response.
+     */
+    ServletUnitHttpResponse() {
+    }
+
+    /**
      * Complete headers.
      */
     private void completeHeaders() {

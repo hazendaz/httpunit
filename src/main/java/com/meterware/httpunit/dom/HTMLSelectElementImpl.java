@@ -31,6 +31,12 @@ public class HTMLSelectElementImpl extends HTMLControl implements HTMLSelectElem
     /** The Constant TYPE_SELECT_MULTIPLE. */
     public static final String TYPE_SELECT_MULTIPLE = "select-multiple";
 
+    /**
+     * Instantiates a new html select element impl.
+     */
+    public HTMLSelectElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLSelectElementImpl();

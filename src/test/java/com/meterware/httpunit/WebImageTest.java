@@ -84,6 +84,12 @@ class WebImageTest extends HttpUnitTest {
     public static final int MAX_GIFTESTCOUNT = 15000;
 
     /**
+     * Instantiates a new web image test.
+     */
+    WebImageTest() {
+    }
+
+    /**
      * test for bug report [ 1432236 ] Downloading gif images uses up sockets by Sir Runcible Spoon and rlindsjo as
      * responded in the sourceforge tracker by himself.
      *

@@ -55,6 +55,12 @@ public class JavaScript {
     private static boolean _throwExceptionsOnError = true;
 
     /**
+     * Instantiates a new java script.
+     */
+    public JavaScript() {
+    }
+
+    /**
      * Checks if is throw exceptions on error.
      *
      * @return true, if is throw exceptions on error
@@ -192,6 +198,12 @@ public class JavaScript {
 
         /** The event capture listeners. */
         protected Map _eventCaptureListeners = new HashMap<>(); // Map<String,Set<EventListener>>
+
+        /**
+         * Instantiates a new java script engine.
+         */
+        JavaScriptEngine() {
+        }
 
         /**
          * initialize JavaScript for the given ScriptEngine.
@@ -522,6 +534,12 @@ public class JavaScript {
         /** The frames. */
         private ElementArray _frames;
 
+        /**
+         * Instantiates a new window.
+         */
+        public Window() {
+        }
+
         @Override
         public String getClassName() {
             return "Window";
@@ -840,6 +858,12 @@ public class JavaScript {
         /** The mime type. */
         private String _mimeType;
 
+        /**
+         * Instantiates a new document.
+         */
+        public Document() {
+        }
+
         @Override
         public String getClassName() {
             return "Document";
@@ -1112,6 +1136,12 @@ public class JavaScript {
         /** The window. */
         private Window _window;
 
+        /**
+         * Instantiates a new location.
+         */
+        public Location() {
+        }
+
         @Override
         public String getClassName() {
             return "Location";
@@ -1304,6 +1334,12 @@ public class JavaScript {
         /** The visibility. */
         private String _visibility = "visible";
 
+        /**
+         * Instantiates a new style.
+         */
+        public Style() {
+        }
+
         @Override
         public String getClassName() {
             return "Style";
@@ -1358,6 +1394,12 @@ public class JavaScript {
 
         /** The client properties. */
         private ClientProperties _clientProperties;
+
+        /**
+         * Instantiates a new navigator.
+         */
+        public Navigator() {
+        }
 
         @Override
         public String getClassName() {
@@ -1449,6 +1491,12 @@ public class JavaScript {
 
         /** The client properties. */
         private ClientProperties _clientProperties;
+
+        /**
+         * Instantiates a new screen.
+         */
+        public Screen() {
+        }
 
         /**
          * Sets the client properties.
@@ -1589,6 +1637,12 @@ public class JavaScript {
         /** The document. */
         private Document _document;
 
+        /**
+         * Instantiates a new html element.
+         */
+        public HTMLElement() {
+        }
+
         @Override
         public String getClassName() {
             return "HTMLElement";
@@ -1642,6 +1696,12 @@ public class JavaScript {
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
 
+        /**
+         * Instantiates a new image.
+         */
+        public Image() {
+        }
+
         @Override
         public String getClassName() {
             return "Image";
@@ -1655,6 +1715,12 @@ public class JavaScript {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new link.
+         */
+        public Link() {
+        }
 
         @Override
         public Document jsGet_document() {
@@ -1677,6 +1743,12 @@ public class JavaScript {
 
         /** The controls. */
         private ElementArray _controls;
+
+        /**
+         * Instantiates a new form.
+         */
+        public Form() {
+        }
 
         @Override
         public String getClassName() {
@@ -1819,6 +1891,12 @@ public class JavaScript {
         /** The form. */
         private Form _form;
 
+        /**
+         * Instantiates a new control.
+         */
+        public Control() {
+        }
+
         @Override
         public String getClassName() {
             return "Control";
@@ -1941,6 +2019,12 @@ public class JavaScript {
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
 
+        /**
+         * Instantiates a new options.
+         */
+        public Options() {
+        }
+
         @Override
         public String getClassName() {
             return "Options";
@@ -1996,6 +2080,12 @@ public class JavaScript {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new option.
+         */
+        public Option() {
+        }
 
         @Override
         public String getClassName() {

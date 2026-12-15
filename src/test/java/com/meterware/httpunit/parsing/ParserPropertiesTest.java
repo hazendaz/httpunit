@@ -101,6 +101,12 @@ public class ParserPropertiesTest extends HttpUnitTest {
     private WebRequest request = null;
 
     /**
+     * Instantiates a new parser properties test.
+     */
+    public ParserPropertiesTest() {
+    }
+
+    /**
      * same page for all tests.
      *
      * @throws Exception

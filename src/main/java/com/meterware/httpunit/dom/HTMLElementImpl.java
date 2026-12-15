@@ -23,6 +23,12 @@ public class HTMLElementImpl extends ElementImpl implements HTMLElement {
     public static final String UNSPECIFIED_ATTRIBUTE = null;
 
     /**
+     * Instantiates a new html element impl.
+     */
+    public HTMLElementImpl() {
+    }
+
+    /**
      * Creates the.
      *
      * @return the element impl

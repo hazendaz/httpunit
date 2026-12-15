@@ -53,6 +53,12 @@ public class BrowserDisplayer {
 	/** The err msg. */
 	static final String errMsg = "Error attempting to launch web browser";
 
+    /**
+     * Instantiates a new browser displayer.
+     */
+    public BrowserDisplayer() {
+    }
+
 	/**
 	 * Bare Bones Browser Launch Version 1.5 (December 10, 2005) By Dem Pilafian.
 	 * Supports: Mac OS X, GNU/Linux, Unix, Windows XP
@@ -61,26 +67,26 @@ public class BrowserDisplayer {
 	 * BareBonesBrowserLaunch.openURL(url); Public Domain Software -- Free to Use
 	 * as You Like
 	 * 
-	 * @see http://www.centerkey.com/java/browser/
-	 * 
 	 * @param url
 	 *          the url to open
 	 * @throws ClassNotFoundException
 	 *           getting class
 	 * @throws NoSuchMethodException
 	 *           yes
-	 * @throws SecurityException
-	 *           well
-	 * @throws InvocationTargetException
-	 *           trying to invloke
 	 * @throws IllegalAccessException
 	 *           trying to access
-	 * @throws IllegalArgumentException
-	 *           bad arguement
+	 * @throws InvocationTargetException
+	 *           trying to invloke
 	 * @throws IOException
 	 *           opening window
 	 * @throws InterruptedException
 	 *           waiting
+	 * @throws SecurityException
+	 *           well
+	 * @throws IllegalArgumentException
+	 *           bad arguement
+	 * @see http://www.centerkey.com/java/browser/
+	 * 
 	 */
 	public static void openURL(URL url) throws ClassNotFoundException,
 			NoSuchMethodException, IllegalAccessException, InvocationTargetException,

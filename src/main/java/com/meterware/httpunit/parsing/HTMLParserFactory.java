@@ -46,6 +46,12 @@ public abstract class HTMLParserFactory {
     private static boolean _forceLower;
 
     /**
+     * Instantiates a new html parser factory.
+     */
+    public HTMLParserFactory() {
+    }
+
+    /**
      * Resets all settings to their default values. This includes the parser selection.
      */
     public static void reset() {

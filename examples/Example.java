@@ -13,6 +13,12 @@ import com.meterware.httpunit.*;
 public class Example {
 
   /**
+     * Instantiates a new example.
+     */
+    public Example() {
+    }
+
+  /**
    * starting point of this Example
    * @param params
    */

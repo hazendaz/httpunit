@@ -22,6 +22,12 @@ class EventAwareTestBase {
     private static ArrayList _events;
 
     /**
+     * Instantiates a new event aware test base.
+     */
+    EventAwareTestBase() {
+    }
+
+    /**
      * Expect event.
      *
      * @param eventName

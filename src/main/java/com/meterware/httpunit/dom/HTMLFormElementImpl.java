@@ -31,6 +31,12 @@ public class HTMLFormElementImpl extends HTMLElementImpl implements HTMLFormElem
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html form element impl.
+     */
+    public HTMLFormElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLFormElementImpl();

@@ -65,6 +65,8 @@ public class MultiDownload extends JPanel implements ActionListener {
 	private boolean withDisplay;
 
 	/**
+	 * Checks if is with display.
+	 *
 	 * @return the withDisplay
 	 */
 	public boolean isWithDisplay() {
@@ -72,6 +74,8 @@ public class MultiDownload extends JPanel implements ActionListener {
 	}
 
 	/**
+	 * Sets the with display.
+	 *
 	 * @param withDisplay the withDisplay to set
 	 */
 	public void setWithDisplay(boolean withDisplay) {
@@ -150,6 +154,9 @@ public class MultiDownload extends JPanel implements ActionListener {
    */
   void updateStatus(final int progress, final String msg) {
       Runnable doSetProgressBarValue = new Runnable() {
+            /**
+             * Run.
+             */
           public void run() {
           	  setStatus(msg);
               progressBar.setValue(progress);
@@ -232,12 +239,12 @@ public class MultiDownload extends JPanel implements ActionListener {
 	/**
 	 * set a new target Folder
 	 * 
-	 * @param targetFolder
-	 *          the targetFolder to set
+	 * @param newTargetFolder the new target folder
 	 * @param withField
 	 *          - shall the GUI display also be set?
 	 
-	 * @param newTargetFolder the new target folder
+	 * @param targetFolder
+	 *          the targetFolder to set
 	 */
 	public void setTargetFolder(File newTargetFolder, boolean withField) {
 		this.targetFolder = newTargetFolder;
@@ -328,6 +335,9 @@ public class MultiDownload extends JPanel implements ActionListener {
 		} // download action
 		else if (evt.getSource().equals(this.downloadButton)) {
 			SwingUtilities.invokeLater(new Runnable() {
+                /**
+                 * Run.
+                 */
 		    public void run() {
 		     downloadAll();
 		    }
@@ -362,6 +372,9 @@ public class MultiDownload extends JPanel implements ActionListener {
 		// Schedule a job for the event dispatch thread:
 		// creating and showing this application's GUI.
 		javax.swing.SwingUtilities.invokeLater(new Runnable() {
+            /**
+             * Run.
+             */
 			public void run() {
 				createAndShowGUI();
 			}

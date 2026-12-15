@@ -26,6 +26,12 @@ import org.junit.jupiter.api.Test;
 class DocumentScriptingTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new document scripting test.
+     */
+    DocumentScriptingTest() {
+    }
+
+    /**
      * Document title.
      *
      * @throws Exception

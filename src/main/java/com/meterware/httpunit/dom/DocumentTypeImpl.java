@@ -22,6 +22,12 @@ public class DocumentTypeImpl extends NodeImpl implements DocumentType {
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new document type impl.
+     */
+    public DocumentTypeImpl() {
+    }
+
     @Override
     public NamedNodeMap getEntities() {
         return null;

@@ -479,4 +479,10 @@ public class HtmlTablesTest extends HttpUnitTest {
 
     /** The wc. */
     private WebConversation _wc;
+
+    /**
+     * Instantiates a new html tables test.
+     */
+    public HtmlTablesTest() {
+    }
 }

@@ -35,6 +35,12 @@ class HTMLTableTest extends AbstractHTMLElementTest {
     private HTMLTableRowElement[] _htmlMainTableRows = new HTMLTableRowElement[3];
 
     /**
+     * Instantiates a new html table test.
+     */
+    HTMLTableTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

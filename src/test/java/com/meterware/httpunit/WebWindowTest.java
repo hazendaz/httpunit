@@ -25,6 +25,12 @@ import org.junit.jupiter.api.Test;
 class WebWindowTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new web window test.
+     */
+    WebWindowTest() {
+    }
+
+    /**
      * Verifies that clicking on a link that specifies the _blank target creates a new window, populated with the
      * contents of the referenced page.
      *

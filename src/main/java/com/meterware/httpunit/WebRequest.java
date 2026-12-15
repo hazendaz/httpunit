@@ -860,6 +860,12 @@ public abstract class WebRequest {
  */
 class JavascriptURLStreamHandler extends URLStreamHandler {
 
+    /**
+     * Instantiates a new javascript url stream handler.
+     */
+    JavascriptURLStreamHandler() {
+    }
+
     @Override
     protected URLConnection openConnection(URL u) throws IOException {
         return null;
@@ -872,6 +878,12 @@ class JavascriptURLStreamHandler extends URLStreamHandler {
  * The Class HttpsURLStreamHandler.
  */
 class HttpsURLStreamHandler extends URLStreamHandler {
+
+    /**
+     * Instantiates a new https url stream handler.
+     */
+    HttpsURLStreamHandler() {
+    }
 
     @Override
     protected URLConnection openConnection(URL u) throws IOException {

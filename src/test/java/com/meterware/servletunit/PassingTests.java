@@ -16,6 +16,12 @@ import org.junit.jupiter.api.Test;
 public class PassingTests {
 
     /**
+     * Instantiates a new passing tests.
+     */
+    public PassingTests() {
+    }
+
+    /**
      * Test addition.
      */
     @Test

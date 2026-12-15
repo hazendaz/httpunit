@@ -28,6 +28,12 @@ public class HttpUserAgentTest {
     public static final PseudoServerTestSupport testSupport = new PseudoServerTestSupport();
 
     /**
+     * Instantiates a new http user agent test.
+     */
+    public HttpUserAgentTest() {
+    }
+
+    /**
      * Define resource.
      *
      * @param resourceName

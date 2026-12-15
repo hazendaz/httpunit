@@ -48,6 +48,12 @@ class HTMLFormTest extends AbstractHTMLElementTest {
     private Element _body;
 
     /**
+     * Instantiates a new html form test.
+     */
+    HTMLFormTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

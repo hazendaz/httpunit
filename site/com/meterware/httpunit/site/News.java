@@ -88,6 +88,12 @@ public class News extends FragmentTemplate  {
         private String _url;
 
         /**
+         * Instantiates a new item.
+         */
+        public Item() {
+        }
+
+        /**
          * As text.
          *
          * @param styleIndex the style index

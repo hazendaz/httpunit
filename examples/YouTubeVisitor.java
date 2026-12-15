@@ -55,6 +55,8 @@ public class YouTubeVisitor extends JPanel implements ActionListener {
 	protected String videoFormat;
 
 	/**
+	 * Gets the video format.
+	 *
 	 * @return the videoFormat
 	 */
 	public String getVideoFormat() {
@@ -85,6 +87,8 @@ public class YouTubeVisitor extends JPanel implements ActionListener {
 	private boolean withDisplay;
 
 	/**
+	 * Checks if is with display.
+	 *
 	 * @return the withDisplay
 	 */
 	public boolean isWithDisplay() {
@@ -92,6 +96,8 @@ public class YouTubeVisitor extends JPanel implements ActionListener {
 	}
 
 	/**
+	 * Sets the with display.
+	 *
 	 * @param withDisplay the withDisplay to set
 	 */
 	public void setWithDisplay(boolean withDisplay) {
@@ -234,12 +240,12 @@ public class YouTubeVisitor extends JPanel implements ActionListener {
 	/**
 	 * set a new target Folder
 	 * 
-	 * @param targetFolder
-	 *          the targetFolder to set
+	 * @param newTargetFolder the new target folder
 	 * @param withField
 	 *          - shall the GUI display also be set?
 	 
-	 * @param newTargetFolder the new target folder
+	 * @param targetFolder
+	 *          the targetFolder to set
 	 */
 	public void setTargetFolder(File newTargetFolder, boolean withField) {
 		this.targetFolder = newTargetFolder;
@@ -395,6 +401,9 @@ public class YouTubeVisitor extends JPanel implements ActionListener {
 		// Schedule a job for the event dispatch thread:
 		// creating and showing this application's GUI.
 		javax.swing.SwingUtilities.invokeLater(new Runnable() {
+            /**
+             * Run.
+             */
 			public void run() {
 				createAndShowGUI();
 			}

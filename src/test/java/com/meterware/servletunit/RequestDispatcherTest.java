@@ -62,6 +62,12 @@ class RequestDispatcherTest {
     private WebXMLString _wxs;
 
     /**
+     * Instantiates a new request dispatcher test.
+     */
+    RequestDispatcherTest() {
+    }
+
+    /**
      * prepare the test.
      *
      * @throws Exception
@@ -255,6 +261,12 @@ class RequestDispatcherTest {
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
 
+        /**
+         * Instantiates a new request dispatcher servlet.
+         */
+        RequestDispatcherServlet() {
+        }
+
         @Override
         public void doGet(HttpServletRequest request, HttpServletResponse response)
                 throws ServletException, IOException {
@@ -271,6 +283,12 @@ class RequestDispatcherTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new error page servlet.
+         */
+        ErrorPageServlet() {
+        }
 
     }
 
@@ -293,6 +311,12 @@ class RequestDispatcherTest {
 
         /** The desired output. */
         static String DESIRED_OUTPUT = DESIRED_REQUEST_URI + DESIRED_QUERY_STRING + DESIRED_SERVLET_PATH;
+
+        /**
+         * Instantiates a new included servlet.
+         */
+        IncludedServlet() {
+        }
 
         @Override
         public void service(HttpServletRequest request, HttpServletResponse response) throws IOException {

@@ -44,6 +44,12 @@ class AttributesTest {
     private Attr _weightAttribute;
 
     /**
+     * Instantiates a new attributes test.
+     */
+    AttributesTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

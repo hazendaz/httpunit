@@ -19,6 +19,12 @@ public class HTMLTitleElementImpl extends HTMLElementImpl implements HTMLTitleEl
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html title element impl.
+     */
+    public HTMLTitleElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLTitleElementImpl();

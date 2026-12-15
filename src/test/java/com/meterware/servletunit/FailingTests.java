@@ -16,6 +16,12 @@ import org.junit.jupiter.api.Test;
 public class FailingTests {
 
     /**
+     * Instantiates a new failing tests.
+     */
+    public FailingTests() {
+    }
+
+    /**
      * Test addition.
      */
     @Test

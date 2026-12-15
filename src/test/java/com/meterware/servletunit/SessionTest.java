@@ -36,6 +36,12 @@ class SessionTest extends ServletUnitTest {
     private ServletContext _servletContext = new ServletUnitServletContext(null);
 
     /**
+     * Instantiates a new session test.
+     */
+    SessionTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

@@ -20,6 +20,12 @@ public class CommentImpl extends CharacterDataImpl implements Comment {
     private static final long serialVersionUID = 1L;
 
     /**
+     * Instantiates a new comment impl.
+     */
+    public CommentImpl() {
+    }
+
+    /**
      * Creates the comment.
      *
      * @param ownerDocument

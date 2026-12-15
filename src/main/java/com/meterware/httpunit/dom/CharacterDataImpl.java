@@ -22,6 +22,12 @@ public abstract class CharacterDataImpl extends NodeImpl implements CharacterDat
     private String _data;
 
     /**
+     * Instantiates a new character data impl.
+     */
+    public CharacterDataImpl() {
+    }
+
+    /**
      * Initialize.
      *
      * @param ownerDocument

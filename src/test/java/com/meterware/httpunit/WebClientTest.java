@@ -44,6 +44,12 @@ import org.junit.jupiter.api.condition.JRE;
 class WebClientTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new web client test.
+     */
+    WebClientTest() {
+    }
+
+    /**
      * Test no such server.
      *
      * @throws Exception
@@ -385,6 +391,12 @@ class WebClientTest extends HttpUnitTest {
      * The Class CookieEcho.
      */
     class CookieEcho extends PseudoServlet {
+
+        /**
+         * Instantiates a new cookie echo.
+         */
+        CookieEcho() {
+        }
 
         @Override
         public WebResource getGetResponse() throws IOException {
@@ -746,6 +758,12 @@ class WebClientTest extends HttpUnitTest {
         /** The extra values. */
         private ArrayList _extraValues = new ArrayList<>();
 
+        /**
+         * Instantiates a new deltas.
+         */
+        Deltas() {
+        }
+
         @Override
         public String toString() {
             StringBuilder sb = new StringBuilder();
@@ -907,11 +925,11 @@ class WebClientTest extends HttpUnitTest {
     /**
      * Tests for bug report 2834933, reported by aptivate.
      *
-     * @see <a href="https://sourceforge.net/tracker/?func=detail&amp;aid=2834933&amp;group_id=6550&amp;atid=106550">Bug
-     *      report 2834933</a>
-     *
      * @throws Exception
      *             if an error occurs
+     *
+     * @see <a href="https://sourceforge.net/tracker/?func=detail&amp;aid=2834933&amp;group_id=6550&amp;atid=106550">Bug
+     *      report 2834933</a>
      */
     @Test
     void maxRedirectsNotExceeded() throws Exception {

@@ -32,6 +32,12 @@ class DocumentImportTest {
     private DocumentImpl _document;
 
     /**
+     * Instantiates a new document import test.
+     */
+    DocumentImportTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

@@ -729,6 +729,12 @@ public abstract class HttpUnitOptions {
     /** The check html content type. */
     private static boolean _checkHtmlContentType = false;
 
+    /**
+     * Instantiates a new http unit options.
+     */
+    public HttpUnitOptions() {
+    }
+
     static {
         reset();
 

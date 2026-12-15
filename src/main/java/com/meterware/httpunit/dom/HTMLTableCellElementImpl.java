@@ -19,6 +19,12 @@ public class HTMLTableCellElementImpl extends HTMLElementImpl
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html table cell element impl.
+     */
+    public HTMLTableCellElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLTableCellElementImpl();

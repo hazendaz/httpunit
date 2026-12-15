@@ -837,4 +837,10 @@ class FormSubmitTest extends HttpUnitTest {
 
     /** The wc. */
     private WebConversation _wc;
+
+    /**
+     * Instantiates a new form submit test.
+     */
+    FormSubmitTest() {
+    }
 }

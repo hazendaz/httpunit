@@ -29,6 +29,12 @@ import org.junit.jupiter.api.Test;
 class MessageBodyRequestTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new message body request test.
+     */
+    MessageBodyRequestTest() {
+    }
+
+    /**
      * make a Request from the given parameters.
      *
      * @param resourceName
@@ -196,6 +202,12 @@ class MessageBodyRequestTest extends HttpUnitTest {
  * The Class BodyEcho.
  */
 class BodyEcho extends PseudoServlet {
+    /**
+     * Instantiates a new body echo.
+     */
+    BodyEcho() {
+    }
+
     /**
      * Returns a resource object as a result of a get request.
      **/

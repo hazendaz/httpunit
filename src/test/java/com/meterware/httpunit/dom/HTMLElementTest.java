@@ -46,6 +46,12 @@ import org.w3c.dom.html.HTMLTitleElement;
 class HTMLElementTest extends AbstractHTMLElementTest {
 
     /**
+     * Instantiates a new html element test.
+     */
+    HTMLElementTest() {
+    }
+
+    /**
      * Case insensitive tag search.
      *
      * @throws Exception

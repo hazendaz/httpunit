@@ -20,6 +20,12 @@ public class HTMLAreaElementImpl extends HTMLElementImpl implements HTMLAreaElem
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html area element impl.
+     */
+    public HTMLAreaElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLAreaElementImpl();

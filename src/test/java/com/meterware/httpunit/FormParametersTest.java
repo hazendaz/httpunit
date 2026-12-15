@@ -794,6 +794,12 @@ class FormParametersTest extends HttpUnitTest {
     private WebConversation _wc;
 
     /**
+     * Instantiates a new form parameters test.
+     */
+    FormParametersTest() {
+    }
+
+    /**
      * Validate set parameter rejected.
      *
      * @param request

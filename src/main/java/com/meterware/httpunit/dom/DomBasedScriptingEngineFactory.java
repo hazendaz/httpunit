@@ -32,6 +32,12 @@ public class DomBasedScriptingEngineFactory implements ScriptingEngineFactory {
     private static final Logger logger = LoggerFactory.getLogger(DomBasedScriptingEngineFactory.class);
 
     /**
+     * Instantiates a new dom based scripting engine factory.
+     */
+    public DomBasedScriptingEngineFactory() {
+    }
+
+    /**
      * check whether this ScriptingEngineFactory is enabled
      */
     @Override

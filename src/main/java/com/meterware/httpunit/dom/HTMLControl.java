@@ -25,6 +25,12 @@ public class HTMLControl extends HTMLElementImpl {
     private static final long serialVersionUID = 1L;
 
     /**
+     * Instantiates a new html control.
+     */
+    public HTMLControl() {
+    }
+
+    /**
      * Gets the disabled.
      *
      * @return the disabled

@@ -50,6 +50,12 @@ public abstract class NodeImpl extends AbstractDomComponent implements Node {
     static IteratorMask SKIP_IFRAMES = subtreeRoot -> subtreeRoot instanceof HTMLIFrameElement;
 
     /**
+     * Instantiates a new node impl.
+     */
+    public NodeImpl() {
+    }
+
+    /**
      * Initialize.
      *
      * @param ownerDocument

@@ -72,6 +72,12 @@ public abstract class Event extends ScriptableObject {
     private long timeStamp;
 
     /**
+     * Instantiates a new event.
+     */
+    public Event() {
+    }
+
+    /**
      * The name of the event (case-insensitive). The name must be an XML name.
      *
      * @return the string

@@ -1011,6 +1011,12 @@ public abstract class WebResponse implements HTMLSegment, CookieSource, DomWindo
     public class Scriptable extends ScriptableDelegate implements NamedDelegate {
 
         /**
+         * Instantiates a new scriptable.
+         */
+        public Scriptable() {
+        }
+
+        /**
          * Alert user.
          *
          * @param message

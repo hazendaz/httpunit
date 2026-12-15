@@ -20,6 +20,12 @@ public class HTMLTableRowElementImpl extends HTMLElementImpl implements HTMLTabl
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html table row element impl.
+     */
+    public HTMLTableRowElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLTableRowElementImpl();

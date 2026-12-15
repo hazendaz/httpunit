@@ -801,6 +801,12 @@ class WebApplication implements SessionListenerDispatcher {
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
 
+        /**
+         * Instantiates a new security check servlet.
+         */
+        SecurityCheckServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             handleLogin(req, resp);
@@ -1093,6 +1099,12 @@ class WebApplication implements SessionListenerDispatcher {
 
         /** The Constant NO_ROLES. */
         private static final String[] NO_ROLES = {};
+
+        /**
+         * Instantiates a new null security constraint.
+         */
+        NullSecurityConstraint() {
+        }
 
         @Override
         public boolean controlsPath(String urlPath) {
@@ -1468,6 +1480,12 @@ class WebApplication implements SessionListenerDispatcher {
 
         /** The default mapping. */
         private WebResourceMapping _defaultMapping;
+
+        /**
+         * Instantiates a new web resource map.
+         */
+        WebResourceMap() {
+        }
 
         /**
          * Put.

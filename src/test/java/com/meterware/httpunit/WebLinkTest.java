@@ -622,4 +622,10 @@ class WebLinkTest extends HttpUnitTest {
 
     /** The simple page. */
     private WebResponse _simplePage;
+
+    /**
+     * Instantiates a new web link test.
+     */
+    WebLinkTest() {
+    }
 }

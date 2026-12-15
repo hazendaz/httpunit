@@ -25,6 +25,12 @@ public class URLEncodedString implements ParameterProcessor {
     private boolean _haveParameters = false;
 
     /**
+     * Instantiates a new url encoded string.
+     */
+    public URLEncodedString() {
+    }
+
+    /**
      * Gets the string.
      *
      * @return the string

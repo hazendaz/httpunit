@@ -14,4 +14,10 @@ public abstract class IllegalRequestParameterException extends RuntimeException 
 
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
+
+    /**
+     * Instantiates a new illegal request parameter exception.
+     */
+    public IllegalRequestParameterException() {
+    }
 }

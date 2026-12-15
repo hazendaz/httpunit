@@ -40,6 +40,12 @@ import org.junit.jupiter.api.Test;
 class ScriptingTest extends AbstractJavaScriptTest {
 
     /**
+     * Instantiates a new scripting test.
+     */
+    ScriptingTest() {
+    }
+
+    /**
      * Java script URL with value.
      *
      * @throws Exception
@@ -1243,11 +1249,11 @@ class ScriptingTest extends AbstractJavaScriptTest {
     /**
      * Regression test for the issue reported by kauffman81.
      *
-     * @see <a href="https://sourceforge.net/forum/forum.php?thread_id=1808696&amp;forum_id=20294">SourceForge forum
-     *      discussion</a>
-     *
      * @throws Exception
      *             if an error occurs
+     *
+     * @see <a href="https://sourceforge.net/forum/forum.php?thread_id=1808696&amp;forum_id=20294">SourceForge forum
+     *      discussion</a>
      */
     @Test
     void javaScriptConfirmPopUp() throws Exception {
@@ -1285,11 +1291,11 @@ class ScriptingTest extends AbstractJavaScriptTest {
     /**
      * Tests function handling in external JavaScript.
      *
-     * @see <a href="https://sourceforge.net/forum/forum.php?thread_id=1406498&amp;forum_id=20294">SourceForge forum
-     *      discussion</a>
-     *
      * @throws Exception
      *             if an error occurs
+     *
+     * @see <a href="https://sourceforge.net/forum/forum.php?thread_id=1406498&amp;forum_id=20294">SourceForge forum
+     *      discussion</a>
      */
     // TODO JWL 7/6/2021 Breaks with nekohtml > 1.9.6.2
     @Disabled

@@ -25,6 +25,12 @@ public class HTMLOptionElementImpl extends HTMLControl implements HTMLOptionElem
     /** The selected. */
     private Boolean _selected;
 
+    /**
+     * Instantiates a new html option element impl.
+     */
+    public HTMLOptionElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLOptionElementImpl();

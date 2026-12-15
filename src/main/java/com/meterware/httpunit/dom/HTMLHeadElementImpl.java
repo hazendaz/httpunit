@@ -17,6 +17,12 @@ public class HTMLHeadElementImpl extends HTMLElementImpl implements HTMLHeadElem
     /** The Constant serialVersionUID. */
     private static final long serialVersionUID = 1L;
 
+    /**
+     * Instantiates a new html head element impl.
+     */
+    public HTMLHeadElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLHeadElementImpl();

@@ -29,6 +29,12 @@ class EventHandlingTest extends HttpUnitTest {
     private WebConversation _wc;
 
     /**
+     * Instantiates a new event handling test.
+     */
+    EventHandlingTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

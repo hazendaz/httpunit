@@ -21,6 +21,12 @@ import java.nio.charset.StandardCharsets;
 abstract class ParameterHolder implements ParameterCollection {
 
     /**
+     * Instantiates a new parameter holder.
+     */
+    ParameterHolder() {
+    }
+
+    /**
      * Specifies the position at which an image button (if any) was clicked. This default implementation does nothing.
      *
      * @param imageButton

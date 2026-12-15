@@ -21,6 +21,12 @@ class RequestContext {
     private ArrayList _newResponses = new ArrayList<>();
 
     /**
+     * Instantiates a new request context.
+     */
+    RequestContext() {
+    }
+
+    /**
      * Adds the new response.
      *
      * @param response

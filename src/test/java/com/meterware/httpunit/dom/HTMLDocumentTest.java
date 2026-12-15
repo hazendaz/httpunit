@@ -43,6 +43,12 @@ class HTMLDocumentTest extends AbstractHTMLElementTest {
     private Element _htmlElement;
 
     /**
+     * Instantiates a new html document test.
+     */
+    HTMLDocumentTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

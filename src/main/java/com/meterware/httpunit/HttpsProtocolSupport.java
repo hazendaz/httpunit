@@ -58,6 +58,12 @@ public abstract class HttpsProtocolSupport {
     private static boolean _httpsProtocolSupportEnabled;
 
     /**
+     * Instantiates a new https protocol support.
+     */
+    public HttpsProtocolSupport() {
+    }
+
+    /**
      * use the given SSL providers - reset the one used so far.
      *
      * @param className

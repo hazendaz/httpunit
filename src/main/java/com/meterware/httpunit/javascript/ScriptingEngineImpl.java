@@ -37,6 +37,12 @@ public abstract class ScriptingEngineImpl extends ScriptableObject implements Sc
     private static ArrayList _errorMessages = new ArrayList<>();
 
     /**
+     * Instantiates a new scripting engine impl.
+     */
+    public ScriptingEngineImpl() {
+    }
+
+    /**
      * clear the list of error Messages.
      */
     static public void clearErrorMessages() {

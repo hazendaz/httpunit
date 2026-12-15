@@ -11,5 +11,11 @@ package com.meterware.httpunit.ssl;
  * The Class Placeholder.
  */
 public class Placeholder {
+
+    /**
+     * Instantiates a new placeholder.
+     */
+    public Placeholder() {
+    }
     // Placeholder for associated test package
 }

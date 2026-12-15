@@ -26,6 +26,12 @@ public class CookieProperties {
     private static ArrayList<CookieListener> _listeners;
 
     /**
+     * Instantiates a new cookie properties.
+     */
+    public CookieProperties() {
+    }
+
+    /**
      * Reset.
      */
     public static void reset() {

@@ -22,6 +22,12 @@ public class HTMLTextAreaElementImpl extends HTMLControl implements HTMLTextArea
     /** The value. */
     private String _value;
 
+    /**
+     * Instantiates a new html text area element impl.
+     */
+    public HTMLTextAreaElementImpl() {
+    }
+
     @Override
     ElementImpl create() {
         return new HTMLTextAreaElementImpl();

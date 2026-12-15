@@ -54,6 +54,12 @@ class NodeTest {
     private Text _text;
 
     /**
+     * Instantiates a new node test.
+     */
+    NodeTest() {
+    }
+
+    /**
      * Sets the up.
      *
      * @throws Exception

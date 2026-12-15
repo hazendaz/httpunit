@@ -22,6 +22,12 @@ public abstract class AbstractJavaScriptTest extends HttpUnitTest {
     public static boolean debugHTML = false;
 
     /**
+     * Instantiates a new abstract java script test.
+     */
+    public AbstractJavaScriptTest() {
+    }
+
+    /**
      * test the given javaScript code by putting it into a function and calling it as a prerequisite make the html code
      * snippet available in the body of the page.
      *

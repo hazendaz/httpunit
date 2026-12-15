@@ -21,6 +21,12 @@ class FilterUrlMap {
     private ArrayList _filters = new ArrayList<>();
 
     /**
+     * Instantiates a new filter url map.
+     */
+    FilterUrlMap() {
+    }
+
+    /**
      * Put.
      *
      * @param urlPattern
@@ -61,6 +67,12 @@ abstract class UrlPatternMatcher {
 
     /** The templates. */
     static UrlPatternMatcher[] _templates = { new ExtensionUrlPatternMatcher(), new PathMappingUrlPatternMatcher() };
+
+    /**
+     * Instantiates a new url pattern matcher.
+     */
+    UrlPatternMatcher() {
+    }
 
     /**
      * New pattern matcher.

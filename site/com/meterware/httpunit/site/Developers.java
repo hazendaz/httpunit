@@ -82,6 +82,13 @@ public class Developers extends FragmentTemplate {
 
 
         /**
+         * Instantiates a new group.
+         */
+        public Group() {
+        }
+
+
+        /**
          * Sets the type.
          *
          * @param type the type
@@ -164,6 +171,12 @@ public class Developers extends FragmentTemplate {
         private String _email;
         /** The text. */
         private String _text;
+
+        /**
+         * Instantiates a new developer.
+         */
+        public Developer() {
+        }
 
         /**
          * Sets the name.

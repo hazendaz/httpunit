@@ -90,5 +90,11 @@ public class BettingPool {
     /** The games. */
     private static BettingPoolGame[] _games = new BettingPoolGame[ NUM_GAMES ];
 
+    /**
+     * Instantiates a new betting pool.
+     */
+    public BettingPool() {
+    }
+
 
 }

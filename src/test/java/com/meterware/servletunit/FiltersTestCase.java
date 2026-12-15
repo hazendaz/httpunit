@@ -67,6 +67,12 @@ class FiltersTestCase {
     private static boolean _servletCalled;
 
     /**
+     * Instantiates a new filters test case.
+     */
+    FiltersTestCase() {
+    }
+
+    /**
      * Verifies that the no-filter case is handled by servlet metadata.
      *
      * @throws Exception
@@ -349,6 +355,12 @@ class FiltersTestCase {
         /** The filter config. */
         private FilterConfig _filterConfig;
 
+        /**
+         * Instantiates a new attribute filter.
+         */
+        AttributeFilter() {
+        }
+
         @Override
         public void init(FilterConfig filterConfig) throws ServletException {
             _filterConfig = filterConfig;
@@ -371,6 +383,12 @@ class FiltersTestCase {
      * The Class TrivialFilter.
      */
     static class TrivialFilter implements Filter {
+
+        /**
+         * Instantiates a new trivial filter.
+         */
+        TrivialFilter() {
+        }
 
         @Override
         public void init(FilterConfig filterConfig) throws ServletException {
@@ -396,6 +414,12 @@ class FiltersTestCase {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new simple get servlet.
+         */
+        SimpleGetServlet() {
+        }
 
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {

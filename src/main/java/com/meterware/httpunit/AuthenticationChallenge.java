@@ -199,6 +199,12 @@ class AuthenticationChallenge extends HttpHeader {
      */
     private static class BasicAuthenticationStrategy implements AuthenticationStrategy {
 
+        /**
+         * Instantiates a new basic authentication strategy.
+         */
+        private BasicAuthenticationStrategy() {
+        }
+
         @Override
         public String createAuthenticationHeader(AuthenticationChallenge challenge, String userName, String password) {
             return "Basic "
@@ -216,6 +222,12 @@ class AuthenticationChallenge extends HttpHeader {
          * The Class Algorithm.
          */
         private static class Algorithm {
+
+            /**
+             * Instantiates a new algorithm.
+             */
+            private Algorithm() {
+            }
 
             /**
              * Append params.
@@ -410,6 +422,12 @@ class AuthenticationChallenge extends HttpHeader {
                 return "\"" + value + "\"";
             }
 
+        }
+
+        /**
+         * Instantiates a new digest authentication strategy.
+         */
+        private DigestAuthenticationStrategy() {
         }
 
         @Override

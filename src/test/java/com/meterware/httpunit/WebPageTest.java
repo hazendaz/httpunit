@@ -36,6 +36,12 @@ import org.xml.sax.SAXException;
 class WebPageTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new web page test.
+     */
+    WebPageTest() {
+    }
+
+    /**
      * No response.
      *
      * @throws Exception

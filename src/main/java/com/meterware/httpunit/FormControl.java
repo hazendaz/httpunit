@@ -704,6 +704,12 @@ abstract class BooleanFormControl extends FormControl {
      */
     class Scriptable extends FormControl.Scriptable {
 
+        /**
+         * Instantiates a new scriptable.
+         */
+        Scriptable() {
+        }
+
         @Override
         public Object get(String propertyName) {
             if (propertyName.equalsIgnoreCase("value")) {
@@ -1037,6 +1043,12 @@ abstract class TextFormControl extends FormControl {
      */
     class Scriptable extends FormControl.Scriptable {
 
+        /**
+         * Instantiates a new scriptable.
+         */
+        Scriptable() {
+        }
+
         @Override
         public Object get(String propertyName) {
             if (propertyName.equalsIgnoreCase("value")) {
@@ -1234,6 +1246,12 @@ class FileSubmitFormControl extends FormControl {
      * The Class Scriptable.
      */
     class Scriptable extends FormControl.Scriptable {
+
+        /**
+         * Instantiates a new scriptable.
+         */
+        Scriptable() {
+        }
 
         @Override
         public Object get(String propertyName) {

@@ -97,6 +97,12 @@ public class SelectionFormControl extends FormControl {
     class Scriptable extends FormControl.Scriptable {
 
         /**
+         * Instantiates a new scriptable.
+         */
+        Scriptable() {
+        }
+
+        /**
          * get the Object with the given property name
          *
          * @param propertyName

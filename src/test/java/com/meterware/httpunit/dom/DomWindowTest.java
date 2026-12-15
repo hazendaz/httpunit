@@ -28,6 +28,12 @@ class DomWindowTest extends AbstractHTMLElementTest {
     private TestWindowProxy _proxy;
 
     /**
+     * Instantiates a new dom window test.
+     */
+    DomWindowTest() {
+    }
+
+    /**
      * Verifies that we can obtain a window for a document and then retrieve document for that window.
      *
      * @throws Exception

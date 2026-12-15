@@ -27,6 +27,12 @@ import org.w3c.dom.html.HTMLBodyElement;
 class DomScriptingTest extends AbstractHTMLElementTest {
 
     /**
+     * Instantiates a new dom scripting test.
+     */
+    DomScriptingTest() {
+    }
+
+    /**
      * Gets the document.
      *
      * @throws Exception

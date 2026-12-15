@@ -23,6 +23,12 @@ import org.junit.jupiter.api.Test;
 class EncodingTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new encoding test.
+     */
+    EncodingTest() {
+    }
+
+    /**
      * Decode with character set as arg.
      *
      * @throws Exception

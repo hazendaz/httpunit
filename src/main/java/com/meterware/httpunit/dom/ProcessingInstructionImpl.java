@@ -26,6 +26,12 @@ public class ProcessingInstructionImpl extends NodeImpl implements ProcessingIns
     private String _data;
 
     /**
+     * Instantiates a new processing instruction impl.
+     */
+    public ProcessingInstructionImpl() {
+    }
+
+    /**
      * Creates the processing impl.
      *
      * @param ownerDocument

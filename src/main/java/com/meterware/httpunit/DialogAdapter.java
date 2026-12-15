@@ -13,6 +13,12 @@ package com.meterware.httpunit;
 public class DialogAdapter implements DialogResponder {
 
     /**
+     * Instantiates a new dialog adapter.
+     */
+    public DialogAdapter() {
+    }
+
+    /**
      * Invoked when the user agent needs to display a confirmation dialog. This default implementation confirms all
      * dialogs.
      */

@@ -21,6 +21,12 @@ import org.junit.jupiter.api.Test;
 class HTMLElementTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new html element test.
+     */
+    HTMLElementTest() {
+    }
+
+    /**
      * I D property.
      *
      * @throws Exception

@@ -42,6 +42,12 @@ import org.junit.jupiter.api.Test;
 class StatelessTest {
 
     /**
+     * Instantiates a new stateless test.
+     */
+    StatelessTest() {
+    }
+
+    /**
      * Not found.
      *
      * @throws Exception
@@ -304,6 +310,12 @@ class StatelessTest {
         /** The response text. */
         static String RESPONSE_TEXT = "the desired content\r\n";
 
+        /**
+         * Instantiates a new simple get servlet.
+         */
+        SimpleGetServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             resp.setContentType("text/html");
@@ -326,6 +338,12 @@ class StatelessTest {
 
         /** The num instances. */
         private static int _numInstances = 0;
+
+        /**
+         * Instantiates a new access count servlet.
+         */
+        AccessCountServlet() {
+        }
 
         @Override
         public void init() throws ServletException {
@@ -368,6 +386,12 @@ class StatelessTest {
         /** The response text. */
         static String RESPONSE_TEXT = "the desired content\r\n";
 
+        /**
+         * Instantiates a new parameter servlet.
+         */
+        ParameterServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             resp.setContentType("text/plain");
@@ -396,6 +420,12 @@ class StatelessTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new body echo.
+         */
+        BodyEcho() {
+        }
 
         /**
          * Returns a resource object as a result of a get request.
@@ -429,6 +459,12 @@ class StatelessTest {
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
 
+        /**
+         * Instantiates a new form submission servlet.
+         */
+        FormSubmissionServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             resp.setContentType("text/html");
@@ -460,6 +496,12 @@ class StatelessTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new frame top servlet.
+         */
+        FrameTopServlet() {
+        }
 
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {

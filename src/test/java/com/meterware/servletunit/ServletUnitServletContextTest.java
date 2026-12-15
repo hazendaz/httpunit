@@ -29,6 +29,12 @@ class ServletUnitServletContextTest {
     private static final String NONEXISTENT_RESOURCE_PATH = "src/test/resources/nonexistent.xml";
 
     /**
+     * Instantiates a new servlet unit servlet context test.
+     */
+    ServletUnitServletContextTest() {
+    }
+
+    /**
      * Gets the resource.
      *
      * @throws Exception

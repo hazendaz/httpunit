@@ -24,6 +24,12 @@ public abstract class AbstractDomComponent extends ScriptingEngineImpl implement
     /** The anonymous function num. */
     private static int _anonymousFunctionNum;
 
+    /**
+     * Instantiates a new abstract dom component.
+     */
+    public AbstractDomComponent() {
+    }
+
     @Override
     public String getClassName() {
         return getClass().getName();

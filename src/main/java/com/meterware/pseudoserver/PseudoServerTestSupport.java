@@ -24,6 +24,12 @@ public class PseudoServerTestSupport implements BeforeEachCallback, AfterEachCal
     /** The server. */
     private PseudoServer _server;
 
+    /**
+     * Instantiates a new pseudo server test support.
+     */
+    public PseudoServerTestSupport() {
+    }
+
     @Override
     public void beforeEach(ExtensionContext context) throws Exception {
         setUpServer();

@@ -38,6 +38,12 @@ public class DocumentImpl extends NodeImpl implements Document {
     protected Element _documentElement;
 
     /**
+     * Instantiates a new document impl.
+     */
+    public DocumentImpl() {
+    }
+
+    /**
      * Creates the document.
      *
      * @return the document impl

@@ -18,6 +18,12 @@ import org.xml.sax.SAXException;
 abstract class XMLUtils {
 
     /**
+     * Instantiates a new xml utils.
+     */
+    XMLUtils() {
+    }
+
+    /**
      * Gets the child node value.
      *
      * @param root

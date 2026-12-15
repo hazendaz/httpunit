@@ -58,6 +58,12 @@ public class WebXMLTest {
     private static final String TEST_TARGET_PATH = "target/build";
 
     /**
+     * Instantiates a new web xml test.
+     */
+    public WebXMLTest() {
+    }
+
+    /**
      * if the dtd file is not on the CLASSPATH there will be nasty java.net.MalformedURLException problems for the
      * Eclipse environment we'll give advice what to do
      *
@@ -634,6 +640,12 @@ public class WebXMLTest {
                 + "<form id='login' action='j_security_check' method='POST'>\r\n" + "  <input name='j_username' />\r\n"
                 + "  <input type='password' name='j_password' />\r\n" + "</form></body></html>";
 
+        /**
+         * Instantiates a new simple logon servlet.
+         */
+        SimpleLogonServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             resp.setContentType("text/html");
@@ -656,6 +668,12 @@ public class WebXMLTest {
         /** The response text. */
         static String RESPONSE_TEXT = "<html><body>Sorry could not login</body></html>";
 
+        /**
+         * Instantiates a new simple error servlet.
+         */
+        SimpleErrorServlet() {
+        }
+
         @Override
         protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
             resp.setContentType("text/html");
@@ -677,6 +695,12 @@ public class WebXMLTest {
 
         /** The response text. */
         static String RESPONSE_TEXT = "the desired content\r\n";
+
+        /**
+         * Instantiates a new simple get servlet.
+         */
+        SimpleGetServlet() {
+        }
 
         @Override
         public void init() throws ServletException {
@@ -720,6 +744,12 @@ public class WebXMLTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new servlet1.
+         */
+        Servlet1() {
+        }
     }
 
     /**
@@ -729,6 +759,12 @@ public class WebXMLTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new servlet2.
+         */
+        Servlet2() {
+        }
     }
 
     /**
@@ -738,6 +774,12 @@ public class WebXMLTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new servlet3.
+         */
+        Servlet3() {
+        }
     }
 
     /**
@@ -747,6 +789,12 @@ public class WebXMLTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new servlet4.
+         */
+        Servlet4() {
+        }
     }
 
     /**
@@ -756,6 +804,12 @@ public class WebXMLTest {
 
         /** The Constant serialVersionUID. */
         private static final long serialVersionUID = 1L;
+
+        /**
+         * Instantiates a new servlet5.
+         */
+        Servlet5() {
+        }
     }
 
 }

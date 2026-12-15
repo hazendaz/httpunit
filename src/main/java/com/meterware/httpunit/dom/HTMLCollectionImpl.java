@@ -26,6 +26,12 @@ public class HTMLCollectionImpl extends ScriptableObject implements HTMLCollecti
     private NodeList _list;
 
     /**
+     * Instantiates a new html collection impl.
+     */
+    public HTMLCollectionImpl() {
+    }
+
+    /**
      * Creates the HTML collection impl.
      *
      * @param list

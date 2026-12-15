@@ -25,6 +25,12 @@ public abstract class NamespaceAwareNodeImpl extends NodeImpl {
     private String _namespaceUri;
 
     /**
+     * Instantiates a new namespace aware node impl.
+     */
+    public NamespaceAwareNodeImpl() {
+    }
+
+    /**
      * Initialize.
      *
      * @param owner

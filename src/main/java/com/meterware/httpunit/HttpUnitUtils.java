@@ -35,6 +35,12 @@ public class HttpUnitUtils {
     private static boolean EXCEPTION_DEBUG = true;
 
     /**
+     * Instantiates a new http unit utils.
+     */
+    public HttpUnitUtils() {
+    }
+
+    /**
      * handle Exceptions and thowables.
      *
      * @param th
@@ -500,6 +506,12 @@ public class HttpUnitUtils {
      * The Class ClasspathEntityResolver.
      */
     static class ClasspathEntityResolver implements EntityResolver {
+
+        /**
+         * Instantiates a new classpath entity resolver.
+         */
+        ClasspathEntityResolver() {
+        }
 
         @Override
         public InputSource resolveEntity(String publicID, String systemID) {

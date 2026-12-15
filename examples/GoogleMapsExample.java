@@ -46,17 +46,19 @@ import com.meterware.httpunit.*;
  */
 public class GoogleMapsExample {
 
-	/**
-	 * shall we show debug information?
-	 */
-	private boolean DEBUG = true;
-	
-	 /** 
-	  * @param filePath the name of the file to open. Not sure if it can accept URLs or just filenames. Path handling could be better, and buffer sizes are hardcoded
-	  
-	  * @return the string
-	  * @throws java.io.IOException the io exception
-	  */ 
+    /**
+     * shall we show debug information?
+     */
+    private boolean DEBUG = true;
+    
+     /** 
+      * Read file as string.
+      *
+      * @param filePath the name of the file to open. Not sure if it can accept URLs or just filenames. Path handling could be better, and buffer sizes are hardcoded
+      *
+      * @return the string
+      * @throws java.io.IOException the io exception
+      */ 
    private static String readFileAsString(String filePath)
    throws java.io.IOException{
        StringBuilder fileData = new StringBuilder(1000);
@@ -74,288 +76,294 @@ public class GoogleMapsExample {
    }
 
 
-	/**
-	 * get a Route description as a Garmin compatible GPX file
-	 * 
-	 * @param startPoint
-	 * @param destPoint
-	 
-	 * @param filename the filename
-	 * @param withDisplay the with display
-	 * @throws Exception the exception
-	 */
-	public void getRouteAsGPX(String startPoint, String destPoint,
-			String filename, boolean withDisplay) throws Exception {
-		String kml = getRouteFromGoogleMaps(startPoint, destPoint, withDisplay,
-				false);
-		if (DEBUG) {
-			System.out.println(kml);
-		}
-		// http://wiki.openstreetmap.org/index.php/JOSM
-		// here is a so called open source kml to gpx converter
-		// http://www.fish-track.com/?page_id=3
-		Document gpxdoc = convertKMLtoGPX(kml);
-		// output the result
-		boolean tostdout=filename==null;
-		if (tostdout){
-			File f = File.createTempFile("httpUnit", ".xml");
-			f.deleteOnExit();
-			filename=f.getAbsolutePath();
-		}	
-		xmlSerialize(gpxdoc, filename);
-		if (tostdout){
-			String xmltext=this.readFileAsString(filename);
-			System.out.println(xmltext);
-		}
-	}
+    /**
+     * get a Route description as a Garmin compatible GPX file
+     * 
+     * @param startPoint
+     * @param destPoint
+     *
+     * @param filename the filename
+     * @param withDisplay the with display
+     * @throws Exception the exception
+     */
+    public void getRouteAsGPX(String startPoint, String destPoint,
+            String filename, boolean withDisplay) throws Exception {
+        String kml = getRouteFromGoogleMaps(startPoint, destPoint, withDisplay,
+                false);
+        if (DEBUG) {
+            System.out.println(kml);
+        }
+        // http://wiki.openstreetmap.org/index.php/JOSM
+        // here is a so called open source kml to gpx converter
+        // http://www.fish-track.com/?page_id=3
+        Document gpxdoc = convertKMLtoGPX(kml);
+        // output the result
+        boolean tostdout=filename==null;
+        if (tostdout){
+            File f = File.createTempFile("httpUnit", ".xml");
+            f.deleteOnExit();
+            filename=f.getAbsolutePath();
+        }    
+        xmlSerialize(gpxdoc, filename);
+        if (tostdout){
+            String xmltext=this.readFileAsString(filename);
+            System.out.println(xmltext);
+        }
+    }
 
-	/**
-	 * create the xml output for the given document
-	 * 
-	 * @param document
-	 * @param filename
-	 * @throws Exception
-	 */
-	public void xmlSerialize(Document document, String filename) throws Exception {
-		OutputFormat outputOptions = new OutputFormat();
-		// outputOptions.setOmitXMLDeclaration(true);
-		outputOptions.setIndent(4);
-		outputOptions.setMethod("xml");
-		// if (System.getProperty("os.name").startsWith("Windows")) {
-		outputOptions.setEncoding("UTF-8");
-		Writer writer = new BufferedWriter(new FileWriter(new File(filename)));
-		DOMSerializer serializer = new XMLSerializer(writer, outputOptions);
-		serializer.serialize(document);
-		writer.close();
-	}
+    /**
+     * create the xml output for the given document
+     * 
+     * @param document
+     * @param filename
+     * @throws Exception
+     */
+    public void xmlSerialize(Document document, String filename) throws Exception {
+        OutputFormat outputOptions = new OutputFormat();
+        // outputOptions.setOmitXMLDeclaration(true);
+        outputOptions.setIndent(4);
+        outputOptions.setMethod("xml");
+        // if (System.getProperty("os.name").startsWith("Windows")) {
+        outputOptions.setEncoding("UTF-8");
+        Writer writer = new BufferedWriter(new FileWriter(new File(filename)));
+        DOMSerializer serializer = new XMLSerializer(writer, outputOptions);
+        serializer.serialize(document);
+        writer.close();
+    }
 
-	/**
-	 * get the subnode with the given tagname
-	 * 
-	 * @param parent
-	 * @param tagName
-	 * @return
-	 
-	 * @param throwException the throw exception
-	 */
-	public Element getSubNode(Element parent, String tagName,
-			boolean throwException) {
-		NodeList subNodes = parent.getElementsByTagName(tagName);
-		if (subNodes.getLength() != 1) {
-			if (throwException)
-				throw new RuntimeException("getSubNode failed for " + parent
-						+ " expected 1 child with tag name '" + tagName + "' but got "
-						+ subNodes.getLength());
-			else
-				return null;
-		}
-		return (Element) subNodes.item(0);
-	}
+    /**
+     * get the subnode with the given tagname
+     * 
+     * @param parent
+     * @param tagName
+     * @param throwException the throw exception
+     * @return
+     
+     */
+    public Element getSubNode(Element parent, String tagName,
+            boolean throwException) {
+        NodeList subNodes = parent.getElementsByTagName(tagName);
+        if (subNodes.getLength() != 1) {
+            if (throwException)
+                throw new RuntimeException("getSubNode failed for " + parent
+                        + " expected 1 child with tag name '" + tagName + "' but got "
+                        + subNodes.getLength());
+            else
+                return null;
+        }
+        return (Element) subNodes.item(0);
+    }
 
-	/**
-	 * convert the given Google Map Direction API file to gpx format
-	 * 
-	 * @param xml
-	 *          - the xml version of the file
-	 * @return
-	 
-	 * @param googlexml the googlexml
-	 * @throws Exception the exception
-	 */
-	public Document convertKMLtoGPX(String googlexml) throws Exception {
-		DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
-		DocumentBuilder builder = factory.newDocumentBuilder();
-		Document kmldoc = builder.parse(new InputSource(new StringReader(googlexml)));
-		Document gpxdoc = builder.newDocument();
-		String comment = "Converted by httpunit GoogleMapsExample";
-		gpxdoc.appendChild(gpxdoc.createComment(comment));
+    /**
+     * convert the given Google Map Direction API file to gpx format
+     * 
+     * @param googlexml the googlexml
+     * @param xml
+     *          - the xml version of the file
+     * @return
+     *
+     * @throws Exception the exception
+     */
+    public Document convertKMLtoGPX(String googlexml) throws Exception {
+        DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
+        DocumentBuilder builder = factory.newDocumentBuilder();
+        Document kmldoc = builder.parse(new InputSource(new StringReader(googlexml)));
+        Document gpxdoc = builder.newDocument();
+        String comment = "Converted by httpunit GoogleMapsExample";
+        gpxdoc.appendChild(gpxdoc.createComment(comment));
 
-		org.w3c.dom.Element root = gpxdoc.createElement("gpx");
-		root.setAttribute("xmlns", "http://www.topografix.com/GPX/1/1");
-		root.setAttribute("creator", "KML2GPX Example by BITPlan");
-		root.setAttribute("version", "1.2");
-		gpxdoc.appendChild(root);
+        org.w3c.dom.Element root = gpxdoc.createElement("gpx");
+        root.setAttribute("xmlns", "http://www.topografix.com/GPX/1/1");
+        root.setAttribute("creator", "KML2GPX Example by BITPlan");
+        root.setAttribute("version", "1.2");
+        gpxdoc.appendChild(root);
 
-		org.w3c.dom.Element metadata = gpxdoc.createElement("metadata");
-		org.w3c.dom.Element metadatalink = gpxdoc.createElement("link");
-		metadatalink.setAttribute("href", "http://www.bitplan.com");
-		metadata.appendChild(metadatalink);
-		org.w3c.dom.Element metadatatext = gpxdoc.createElement("text");
-		metadatatext.setTextContent("BITPlan GmbH, Willich, Germany");
-		metadatalink.appendChild(metadatatext);
-		root.appendChild(metadata);
+        org.w3c.dom.Element metadata = gpxdoc.createElement("metadata");
+        org.w3c.dom.Element metadatalink = gpxdoc.createElement("link");
+        metadatalink.setAttribute("href", "http://www.bitplan.com");
+        metadata.appendChild(metadatalink);
+        org.w3c.dom.Element metadatatext = gpxdoc.createElement("text");
+        metadatatext.setTextContent("BITPlan GmbH, Willich, Germany");
+        metadatalink.appendChild(metadatatext);
+        root.appendChild(metadata);
 
-		org.w3c.dom.Element route = gpxdoc.createElement("rte");
-		root.appendChild(route);
-		NodeList routePoints = kmldoc.getElementsByTagName("step");
-		for (int i = 0; i < routePoints.getLength(); i++) {
-			Element stepNode = (Element) routePoints.item(i);
-			String instructions = getSubNode(stepNode, "html_instructions", true).getTextContent();
-			if (DEBUG)
-				System.out.println("found route point " + i + ": " + instructions);
+        org.w3c.dom.Element route = gpxdoc.createElement("rte");
+        root.appendChild(route);
+        NodeList routePoints = kmldoc.getElementsByTagName("step");
+        for (int i = 0; i < routePoints.getLength(); i++) {
+            Element stepNode = (Element) routePoints.item(i);
+            String instructions = getSubNode(stepNode, "html_instructions", true).getTextContent();
+            if (DEBUG)
+                System.out.println("found route point " + i + ": " + instructions);
 
-			Element endNode=getSubNode(stepNode,"end_location",true);
-			Element latNode=getSubNode(endNode, "lat",true);
-			Element lonNode=getSubNode(endNode,"lng",true);
-			if (latNode != null && lonNode!=null) {
-				org.w3c.dom.Element routePoint = gpxdoc.createElement("rtept");
-				routePoint.setAttribute("lon", lonNode.getTextContent());
-				routePoint.setAttribute("lat", latNode.getTextContent());
-				org.w3c.dom.Element routePointName = gpxdoc.createElement("name");
-				routePointName.setTextContent("step"+i);
-				routePoint.appendChild(routePointName);
-				route.appendChild(routePoint);
-			}
-		}
-		return gpxdoc;
-	}
+            Element endNode=getSubNode(stepNode,"end_location",true);
+            Element latNode=getSubNode(endNode, "lat",true);
+            Element lonNode=getSubNode(endNode,"lng",true);
+            if (latNode != null && lonNode!=null) {
+                org.w3c.dom.Element routePoint = gpxdoc.createElement("rtept");
+                routePoint.setAttribute("lon", lonNode.getTextContent());
+                routePoint.setAttribute("lat", latNode.getTextContent());
+                org.w3c.dom.Element routePointName = gpxdoc.createElement("name");
+                routePointName.setTextContent("step"+i);
+                routePoint.appendChild(routePointName);
+                route.appendChild(routePoint);
+            }
+        }
+        return gpxdoc;
+    }
 
-	/**
-	 * the url to use
-	 */
-	public static String url = "http://maps.google.com/maps/api/directions/xml";
+    /**
+     * the url to use
+     */
+    public static String url = "http://maps.google.com/maps/api/directions/xml";
+
+    /**
+     * Instantiates a new google maps example.
+     */
+    public GoogleMapsExample() {
+    }
 
 
-	/**
-	 * error handling in case the Google Maps WebPage has changed
-	 * 
-	 * @throws Exception
-	 
-	 * @param msg the msg
-	 */
-	public void notifyGoogleMapsHasChanged(String msg) throws Exception {
-		throw new Exception(
-				"GoogleMaps lookupForm at "
-						+ msg
-						+ "\n has changed - please notify the author of this example via the httpunit-develop mailing list");
-	}
+    /**
+     * error handling in case the Google Maps WebPage has changed
+     * 
+     * @param msg the msg
+     * @throws Exception
+     *
+     */
+    public void notifyGoogleMapsHasChanged(String msg) throws Exception {
+        throw new Exception(
+                "GoogleMaps lookupForm at "
+                        + msg
+                        + "\n has changed - please notify the author of this example via the httpunit-develop mailing list");
+    }
 
-	/**
-	 * get a route from google maps with the given start and destination points
-	 * 
-	 * @param startPoint
-	 * @param destPoint
-	 * @param withDisplay
-	 * @param asKML
-	 
-	 * @return the string
-	 * @throws Exception the exception
-	 */
-	public String getRouteFromGoogleMaps(String startPoint, String destPoint,
-			boolean withDisplay, boolean asKML) throws Exception {
-		// and now indirectly
-		// create the conversation object which will maintain state for us
-		WebConversation wc = new WebConversation();
+    /**
+     * get a route from google maps with the given start and destination points
+     * 
+     * @param startPoint
+     * @param destPoint
+     * @param withDisplay
+     * @param asKML
+     *
+     * @return the string
+     * @throws Exception the exception
+     */
+    public String getRouteFromGoogleMaps(String startPoint, String destPoint,
+            boolean withDisplay, boolean asKML) throws Exception {
+        // and now indirectly
+        // create the conversation object which will maintain state for us
+        WebConversation wc = new WebConversation();
 
-		// Obtain the main page on the google maps web site
-		WebRequest request = new GetMethodWebRequest(url);
-		request.setParameter("origin", startPoint);
-		request.setParameter("destination", destPoint);
-		request.setParameter("sensor", "false");
-		if (DEBUG)
-			System.out.println("requesting "+url+"?"+request.getQueryString());
-		WebResponse response=null;
-		try {
-			response = wc.getResponse(request);
-		} catch (Throwable th) {
-			String[] paramnames = request.getRequestParameterNames();
-			System.err.print("valid parameter names are: ");
-			String delim = "";
-			for (int i = 0; i < paramnames.length; i++) {
-				System.err.print(delim + i + ":" + paramnames[i]);
-				delim = ",";
-			}
-			System.err.println();
-			this.notifyGoogleMapsHasChanged(request.toString() + ":"
-					+ th.getMessage());
-		}
-		//if (withDisplay)
-		//	BrowserDisplayer.showResponseInBrowser(response);
-		return (response.getText());
-	}
+        // Obtain the main page on the google maps web site
+        WebRequest request = new GetMethodWebRequest(url);
+        request.setParameter("origin", startPoint);
+        request.setParameter("destination", destPoint);
+        request.setParameter("sensor", "false");
+        if (DEBUG)
+            System.out.println("requesting "+url+"?"+request.getQueryString());
+        WebResponse response=null;
+        try {
+            response = wc.getResponse(request);
+        } catch (Throwable th) {
+            String[] paramnames = request.getRequestParameterNames();
+            System.err.print("valid parameter names are: ");
+            String delim = "";
+            for (int i = 0; i < paramnames.length; i++) {
+                System.err.print(delim + i + ":" + paramnames[i]);
+                delim = ",";
+            }
+            System.err.println();
+            this.notifyGoogleMapsHasChanged(request.toString() + ":"
+                    + th.getMessage());
+        }
+        //if (withDisplay)
+        //    BrowserDisplayer.showResponseInBrowser(response);
+        return (response.getText());
+    }
 
-	/**
-	 * get the distance between two given locations from the Google Maps API xml
-	 * file
-	 * 
-	 * @param
-	 
-	 * @param startPoint the start point
-	 * @param endPoint the end point
-	 * @param withDisplay the with display
-	 * @return the string
-	 * @throws Exception the exception
-	 */
-	public String getDistance(String startPoint, String endPoint,
-			boolean withDisplay) throws Exception {
-		String route = getRouteFromGoogleMaps(startPoint, endPoint, withDisplay,
-				false);
-		String[] driveLocale = { "Driving directions", "Route" };
-		String[] unitLocale = { "mi", "km" };
-		for (int i = 0; i < driveLocale.length; i++) {
-			int drivePos = route.indexOf(driveLocale[i]);
-			if (drivePos > 0) {
-				String driveString = route.substring(drivePos);
-				int unitPos = driveString.indexOf(unitLocale[i]);
-				if (unitPos > 0) {
-					String distanceString = driveString.substring(1, unitPos
-							+ unitLocale[i].length());
-					int divPos;
-					while ((divPos = distanceString.indexOf("<div>")) > 0) {
-						distanceString = distanceString.substring(divPos + 5);
-					}
-					distanceString = distanceString.replace("&#160;", " ");
-					distanceString = distanceString.replace("<b>", "");
-					return distanceString;
-				}
-			}
-		}
-		return "?";
-	}
+    /**
+     * get the distance between two given locations from the Google Maps API xml
+     * file
+     * 
+     * @param startPoint the start point
+     * @param endPoint the end point
+     * @param withDisplay the with display
+     * @param
+     *
+     * @return the string
+     * @throws Exception the exception
+     */
+    public String getDistance(String startPoint, String endPoint,
+            boolean withDisplay) throws Exception {
+        String route = getRouteFromGoogleMaps(startPoint, endPoint, withDisplay,
+                false);
+        String[] driveLocale = { "Driving directions", "Route" };
+        String[] unitLocale = { "mi", "km" };
+        for (int i = 0; i < driveLocale.length; i++) {
+            int drivePos = route.indexOf(driveLocale[i]);
+            if (drivePos > 0) {
+                String driveString = route.substring(drivePos);
+                int unitPos = driveString.indexOf(unitLocale[i]);
+                if (unitPos > 0) {
+                    String distanceString = driveString.substring(1, unitPos
+                            + unitLocale[i].length());
+                    int divPos;
+                    while ((divPos = distanceString.indexOf("<div>")) > 0) {
+                        distanceString = distanceString.substring(divPos + 5);
+                    }
+                    distanceString = distanceString.replace("&#160;", " ");
+                    distanceString = distanceString.replace("<b>", "");
+                    return distanceString;
+                }
+            }
+        }
+        return "?";
+    }
 
-	/**
-	 * Start the Route as GPX converter with the given command line parameters
-	 * display usage with and example if no parameters are given
-	 * 
-	 * @param params
-	 */
-	public static void main(String[] params) {
-		try {
-			if (params.length < 3) {
-				System.out
-						.println("Usage: java RouteAsGPX [from] [to] [filename] [nodisplay]");
-				System.out
-						.println("      e.g. java RouteAsGPX sfo CA-94526 sfoexample.gpx");
-				System.out
-						.println("         to get the route as a Garmin compatible GPX file");
-				System.out.println("      e.g. java RouteAsGPX sfo CA-94526");
-				System.out.println("         to output to stdout/screen");
-				String[] defaultParams = { "sfo", "CA-94526", };
-				// defaultParams={"sfo","CA-94526","sfoexample.gpx"};
-				params = defaultParams;
-				System.out.println("will demonstrate usage with the route "
-						+ defaultParams[0] + " - " + defaultParams[1] + " to stdout ");
-			}
-			/**
-			 * This is how to use the example in germany:
-			 * GoogleMapsExample.url="http://maps.google.de/maps";
-			 * GoogleMapsExample.directions="Route berechnen";
-			 */
-			GoogleMapsExample routeAsGPX = new GoogleMapsExample();
-			HttpUnitOptions.setScriptingEnabled(false);
+    /**
+     * Start the Route as GPX converter with the given command line parameters
+     * display usage with and example if no parameters are given
+     * 
+     * @param params
+     */
+    public static void main(String[] params) {
+        try {
+            if (params.length < 3) {
+                System.out
+                        .println("Usage: java RouteAsGPX [from] [to] [filename] [nodisplay]");
+                System.out
+                        .println("      e.g. java RouteAsGPX sfo CA-94526 sfoexample.gpx");
+                System.out
+                        .println("         to get the route as a Garmin compatible GPX file");
+                System.out.println("      e.g. java RouteAsGPX sfo CA-94526");
+                System.out.println("         to output to stdout/screen");
+                String[] defaultParams = { "sfo", "CA-94526", };
+                // defaultParams={"sfo","CA-94526","sfoexample.gpx"};
+                params = defaultParams;
+                System.out.println("will demonstrate usage with the route "
+                        + defaultParams[0] + " - " + defaultParams[1] + " to stdout ");
+            }
+            /**
+             * This is how to use the example in germany:
+             * GoogleMapsExample.url="http://maps.google.de/maps";
+             * GoogleMapsExample.directions="Route berechnen";
+             */
+            GoogleMapsExample routeAsGPX = new GoogleMapsExample();
+            HttpUnitOptions.setScriptingEnabled(false);
 
-			boolean withDisplay = true;
-			if (params.length >= 4)
-				withDisplay = false;
-			String startPoint = params[0];
-			String endPoint = params[1];
-			String filename = null;
-			if (params.length>2)
-			  filename=params[2];
-	  	routeAsGPX.getRouteAsGPX(startPoint, endPoint, filename, withDisplay);
-		} catch (Exception e) {
-			System.err.println("Exception: " + e);
-			e.printStackTrace();
-		}
-	}
+            boolean withDisplay = true;
+            if (params.length >= 4)
+                withDisplay = false;
+            String startPoint = params[0];
+            String endPoint = params[1];
+            String filename = null;
+            if (params.length>2)
+              filename=params[2];
+          routeAsGPX.getRouteAsGPX(startPoint, endPoint, filename, withDisplay);
+        } catch (Exception e) {
+            System.err.println("Exception: " + e);
+            e.printStackTrace();
+        }
+    }
 }

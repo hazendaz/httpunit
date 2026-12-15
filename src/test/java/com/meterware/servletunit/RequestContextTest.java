@@ -46,6 +46,12 @@ import org.junit.jupiter.api.Test;
 class RequestContextTest extends HttpUnitTest {
 
     /**
+     * Instantiates a new request context test.
+     */
+    RequestContextTest() {
+    }
+
+    /**
      * Verify parsing of a query string.
      *
      * @throws Exception

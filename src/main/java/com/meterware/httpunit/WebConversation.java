@@ -159,6 +159,7 @@ public class WebConversation extends WebClient {
      * @throws MalformedURLException
      *             the malformed URL exception
      * @throws URISyntaxException
+     *             the URI syntax exception
      */
     private URL getRequestURL(WebRequest request) throws MalformedURLException, URISyntaxException {
         DNSListener dnsListener = getClientProperties().getDnsListener();
